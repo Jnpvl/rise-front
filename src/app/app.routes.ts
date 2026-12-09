@@ -23,6 +23,11 @@ export const routes: Routes = [
     loadComponent: loadServicesHub,
   },
   {
+    path: 'servicios/podologia-pie-diabetico',
+    redirectTo: '/servicios/pie-diabetico',
+    pathMatch: 'full',
+  },
+  {
     path: 'servicios/:slug',
     loadComponent: loadServicePage,
   },

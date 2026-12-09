@@ -1,12 +1,12 @@
 // Copy de Ahri, 4 de octubre de 2026. Las claves de referencia se conservan; las que empiezan con _ no se renderizan.
 export const HOME_COPY = {
-  "_nota": "Texto corto de la HOME de RISE para el rediseño (Ahri, 4 oct 2026). Se conservan sin cambio: H1, title, meta, H2 SEO y las 6 páginas de servicio. Lo recortado se redistribuye (ver 'redistribucion'). Sin precios; podología genérica, se agenda por WhatsApp. Las claves que empiezan con _ no se muestran.",
+  "_nota": "Texto de la HOME. El title y la meta que Google lee viven en servicios.json; el H1 visible es conservar_sin_cambio.h1. Sin precios, sin nombres de médicos y sin llamar «clínica» a RISE. Las claves que empiezan con _ no se muestran.",
   "conservar_sin_cambio": {
-    "title": "Servicios Médicos RISE | Consultorio en Hermosillo, Sonora",
-    "h1": "Servicios Médicos RISE, tu consultorio en Hermosillo",
-    "meta": "Consultorio en Hermosillo: consulta general, podología, curaciones, análisis clínicos y más. Lunes a viernes de 9:00 a 13:00. Escríbenos por WhatsApp.",
+    "title": "Servicios Médicos RISE | Consultorio médico en Hermosillo",
+    "h1": "Servicios Médicos RISE, consultorio médico en Hermosillo",
+    "meta": "Consultorio médico en Col. Constitución, Hermosillo: pie diabético, heridas avanzadas, podología, análisis clínicos y médico a domicilio. WhatsApp 662 353 3813.",
     "h2_seo": [
-      "Servicios pensados para tu consulta",
+      "Servicios del consultorio en Hermosillo",
       "Una visita simple, de principio a fin",
       "Dónde y cuándo",
       "Solicita tu cita",
@@ -14,9 +14,9 @@ export const HOME_COPY = {
     ]
   },
   "hero": {
-    "eyebrow": "Consultorio en Hermosillo",
-    "titulo_corto": "Atención médica cercana, con tiempo para escucharte",
-    "frase": "Consulta general, podología, curaciones y más, siempre con valoración del médico.",
+    "eyebrow": "Consultorio médico en Hermosillo",
+    "titulo_corto": "Atención cercana para tus pies, tus heridas y tu salud",
+    "frase": "Revisamos el pie diabético, curamos heridas que no cierran, y también hay podología, análisis clínicos y consulta a domicilio.",
     "cta_primario": {
       "texto": "Agendar cita",
       "destino": "#agenda"
@@ -47,29 +47,44 @@ export const HOME_COPY = {
   "servicios": {
     "eyebrow": "Lo que hacemos",
     "titulo_visible": "Servicios para tu consulta",
-    "subtitulo": "Elige el que necesitas y conoce los detalles.",
+    "subtitulo": "Pie diabético, heridas que no cierran, podología, análisis clínicos y consulta a domicilio.",
     "enlace_tarjeta": "Ver más →"
   },
   "tarjetas": [
+    {
+      "titulo": "Pie diabético",
+      "linea": "Revisión y cuidado del pie si vives con diabetes.",
+      "enlace": "/servicios/pie-diabetico"
+    },
+    {
+      "titulo": "Heridas avanzadas",
+      "linea": "Curación y seguimiento de heridas que no cierran.",
+      "enlace": "/servicios/heridas-avanzadas"
+    },
+    {
+      "titulo": "Podología",
+      "linea": "Revisión de pies y uñas; se agenda por WhatsApp.",
+      "enlace": "/servicios/podologia"
+    },
+    {
+      "titulo": "Análisis clínicos",
+      "linea": "Estudios para apoyar tu valoración. Pregunta cuál necesitas.",
+      "enlace": "/servicios/analisis-clinicos"
+    },
+    {
+      "titulo": "Consulta a domicilio",
+      "linea": "El médico va a tu casa en Hermosillo; se agenda por WhatsApp.",
+      "enlace": "/servicios/consulta-a-domicilio"
+    },
     {
       "titulo": "Consulta de medicina general",
       "linea": "Valoración médica con tiempo para resolver tus dudas.",
       "enlace": "/servicios/consulta-medicina-general"
     },
     {
-      "titulo": "Podología y pie diabético",
-      "linea": "Revisión y cuidado de tus pies; agenda por WhatsApp.",
-      "enlace": "/servicios/podologia-pie-diabetico"
-    },
-    {
       "titulo": "Curaciones",
       "linea": "Curaciones, sueros y procedimientos menores.",
       "enlace": "/servicios/curaciones"
-    },
-    {
-      "titulo": "Análisis clínicos",
-      "linea": "Estudios según indicación; pregunta por el que necesitas.",
-      "enlace": "/servicios/analisis-clinicos"
     },
     {
       "titulo": "Antidoping",
@@ -131,10 +146,13 @@ export const HOME_COPY = {
       "mensaje": "Mensaje (opcional)"
     },
     "opciones_servicio": [
-      "Consulta general",
-      "Podología / pie diabético",
-      "Curaciones",
+      "Pie diabético",
+      "Heridas avanzadas",
+      "Podología",
       "Análisis clínicos",
+      "Consulta a domicilio",
+      "Consulta general",
+      "Curaciones",
       "Antidoping",
       "Yesos / retiro de puntos",
       "Otro"
@@ -144,14 +162,19 @@ export const HOME_COPY = {
     "confirmacion": "Gracias, recibimos tu solicitud. Te confirmamos por WhatsApp en horario de atención (lunes a viernes, 9:00 a 13:00)."
   },
   "pie": {
-    "linea_marca": "Consultorio en Hermosillo, Sonora. Levántate, recupérate, mejora.",
+    "linea_marca": "Consultorio médico en Hermosillo, Sonora. Levántate, recupérate, mejora.",
     "direccion": "C. Benito Juárez 177, Col. Constitución, 83150 Hermosillo",
     "horario": "Lun–Vie 9:00 a 13:00",
     "columna_servicios": [
-      "Medicina general",
-      "Podología y pie diabético",
-      "Curaciones",
-      "Análisis clínicos"
+      { "titulo": "Pie diabético", "enlace": "/servicios/pie-diabetico" },
+      { "titulo": "Heridas avanzadas", "enlace": "/servicios/heridas-avanzadas" },
+      { "titulo": "Podología", "enlace": "/servicios/podologia" },
+      { "titulo": "Análisis clínicos", "enlace": "/servicios/analisis-clinicos" },
+      { "titulo": "Consulta a domicilio", "enlace": "/servicios/consulta-a-domicilio" },
+      { "titulo": "Medicina general", "enlace": "/servicios/consulta-medicina-general" },
+      { "titulo": "Curaciones", "enlace": "/servicios/curaciones" },
+      { "titulo": "Antidoping", "enlace": "/servicios/antidoping" },
+      { "titulo": "Yesos y retiro de puntos", "enlace": "/servicios/yesos-puntos" }
     ],
     "contacto": [
       "662 353 3813",

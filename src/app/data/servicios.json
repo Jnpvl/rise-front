@@ -3,19 +3,19 @@
     "brand": "Servicios Médicos RISE",
     "lang": "es-MX",
     "base_url": "https://serviciosmedicosrise.com",
-    "generated": "2026-10-02",
-    "version": "v2 (menos específico, más informativo)",
+    "generated": "2026-12-09",
+    "version": "v3 (prioridades: pie diabético, heridas avanzadas, podología, análisis, domicilio)",
     "note": "Sin cifras de costo. Sin datos de volumen de búsqueda. Contenido sujeto a confirmación de JP en los puntos marcados."
   },
   "donde_cuando_html": "<aside class=\"donde-cuando\">\n  <h3>Dónde y cuándo</h3>\n  <p><strong>Servicios Médicos RISE</strong><br>\n  C. Benito Juárez 177, Col. Constitución, 83150 Hermosillo, Sonora.<br>\n  Lunes a viernes de 9:00 a 13:00.<br>\n  WhatsApp y teléfono: <a href=\"tel:+526623533813\">662 353 3813</a><br>\n  Correo: <a href=\"mailto:serviciomedicorise@gmail.com\">serviciomedicorise@gmail.com</a></p>\n  <p><a class=\"btn-wa\" href=\"https://wa.me/526623533813\" target=\"_blank\" rel=\"noopener\">Escríbenos por WhatsApp</a></p>\n</aside>",
   "home": {
-    "title": "Servicios Médicos RISE | Consultorio en Hermosillo, Sonora",
-    "meta": "Consultorio en Hermosillo: consulta general, podología, curaciones, análisis clínicos y más. Lunes a viernes de 9:00 a 13:00. Escríbenos por WhatsApp.",
-    "h1": "Servicios Médicos RISE, tu consultorio en Hermosillo",
+    "title": "Servicios Médicos RISE | Consultorio médico en Hermosillo",
+    "meta": "Consultorio médico en Col. Constitución, Hermosillo: pie diabético, heridas avanzadas, podología, análisis clínicos y médico a domicilio. WhatsApp 662 353 3813.",
+    "h1": "Servicios Médicos RISE, consultorio médico en Hermosillo",
     "intro": [
-      "Levántate, recupérate, mejora. En Servicios Médicos RISE te recibimos con atención cercana, clara y profesional, con tiempo para escucharte y resolver tus dudas.",
-      "Ofrecemos consulta de medicina general, podología y revisión de pie diabético, curaciones, análisis clínicos, antidoping, yesos e inmovilización, y suturas y retiro de puntos, además de sueros y procedimientos menores. En cada caso, el médico valora y decide qué procede.",
-      "Estamos en la Col. Constitución, en Hermosillo, de lunes a viernes de 9:00 a 13:00. Para información detallada de cualquier servicio, escríbenos por WhatsApp al 662 353 3813. Ante una urgencia grave, acude a urgencias o llama al 911."
+      "Levántate, recupérate, mejora. En el consultorio Servicios Médicos RISE te recibimos con atención cercana, en Col. Constitución, Hermosillo.",
+      "La prioridad de la consulta es el pie diabético, la curación de heridas avanzadas, la podología, los análisis clínicos y la consulta a domicilio. También hay medicina general, curaciones, antidoping y yesos o retiro de puntos. En cada caso, el médico valora y decide qué procede.",
+      "Estamos en C. Benito Juárez 177, de lunes a viernes de 9:00 a 13:00. Escríbenos por WhatsApp al 662 353 3813. Ante una urgencia grave, acude a urgencias o llama al 911."
     ],
     "h2s": [
       "Servicios en Hermosillo (conserva «Servicios pensados para tu consulta» si prefieres el texto actual)",
@@ -34,7 +34,7 @@
       "url": "https://serviciosmedicosrise.com/",
       "logo": "https://serviciosmedicosrise.com/logo-clear.png",
       "slogan": "Levántate, recupérate, mejora.",
-      "description": "Consultorio en Hermosillo, Sonora: consulta de medicina general, podología y pie diabético, curaciones, análisis clínicos, antidoping, yesos y retiro de puntos.",
+      "description": "Consultorio médico en Col. Constitución, Hermosillo: pie diabético, curación de heridas avanzadas, podología, análisis clínicos, consulta a domicilio, medicina general, curaciones, antidoping y yesos o retiro de puntos.",
       "telephone": "+52 662 353 3813",
       "email": "serviciomedicorise@gmail.com",
       "address": {
@@ -66,220 +66,198 @@
       "sameAs": [
         "https://www.facebook.com/profile.php?id=61578185986868",
         "https://www.instagram.com/serviciosmedicos_rise"
+      ],
+      "image": "https://serviciosmedicosrise.com/og-consultorio-rise.png",
+      "availableService": [
+        {
+          "@type": "MedicalProcedure",
+          "name": "Revisión de pie diabético",
+          "url": "https://serviciosmedicosrise.com/servicios/pie-diabetico"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "name": "Curación de heridas avanzadas",
+          "url": "https://serviciosmedicosrise.com/servicios/heridas-avanzadas"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "name": "Podología",
+          "url": "https://serviciosmedicosrise.com/servicios/podologia"
+        },
+        {
+          "@type": "MedicalTest",
+          "name": "Análisis clínicos",
+          "url": "https://serviciosmedicosrise.com/servicios/analisis-clinicos"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "name": "Consulta médica a domicilio",
+          "url": "https://serviciosmedicosrise.com/servicios/consulta-a-domicilio"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "name": "Consulta de medicina general",
+          "url": "https://serviciosmedicosrise.com/servicios/consulta-medicina-general"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "name": "Curaciones",
+          "url": "https://serviciosmedicosrise.com/servicios/curaciones"
+        },
+        {
+          "@type": "MedicalTest",
+          "name": "Prueba antidoping",
+          "url": "https://serviciosmedicosrise.com/servicios/antidoping"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "name": "Yesos, férulas y retiro de puntos",
+          "url": "https://serviciosmedicosrise.com/servicios/yesos-puntos"
+        }
       ]
     }
   },
+  "hub": {
+    "title": "Servicios del consultorio médico RISE en Hermosillo",
+    "meta": "Pie diabético, heridas avanzadas, podología, análisis clínicos y médico a domicilio en el consultorio RISE, Col. Constitución, Hermosillo.",
+    "h1": "Servicios del consultorio médico en Hermosillo",
+    "intro": "En Col. Constitución atendemos pie diabético, curación de heridas avanzadas, podología, análisis clínicos y consulta a domicilio. También medicina general, curaciones, antidoping y yesos o retiro de puntos."
+  },
   "pages": [
     {
-      "key": "podologia",
-      "name": "Podología y pie diabético",
-      "slug": "/servicios/podologia-pie-diabetico",
-      "url": "https://serviciosmedicosrise.com/servicios/podologia-pie-diabetico",
-      "title": "Podología y pie diabético en Hermosillo | Servicios RISE",
-      "meta": "Atención podológica y revisión de pie diabético en Hermosillo, con valoración según tu caso. Escríbenos por WhatsApp 662 353 3813 y te orientamos.",
-      "h1": "Podología y pie diabético en Hermosillo",
+      "key": "pie-diabetico",
+      "name": "Pie diabético",
+      "slug": "/servicios/pie-diabetico",
+      "url": "https://serviciosmedicosrise.com/servicios/pie-diabetico",
+      "title": "Pie diabético en Hermosillo | Consultorio médico RISE",
+      "meta": "Revisión de pie diabético en el consultorio médico RISE, Col. Constitución, Hermosillo. Si una herida del pie no cierra, la valoramos. WhatsApp 662 353 3813.",
+      "h1": "Pie diabético en Hermosillo",
       "h2": [
-        "Cuidado de pies y uñas",
-        "Pie diabético: revisión y prevención",
+        "Qué revisamos",
+        "Señales para consultar",
+        "Si la herida no cierra",
         "Qué esperar en el consultorio"
       ],
-      "body_html": "<p>En Servicios Médicos RISE ofrecemos podología en Hermosillo, que se agenda por WhatsApp: revisamos tus pies y uñas y, según tu caso, te orientamos sobre el cuidado que corresponde. Si vives con diabetes, también damos revisión y cuidado preventivo del pie, con indicaciones claras para el día a día.</p>\n<h2>Cuidado de pies y uñas</h2>\n<p>Es una opción para quienes tienen molestias en los pies o las uñas, o simplemente quieren una revisión. En la valoración se define qué procede en cada situación.</p>\n<h2>Pie diabético: revisión y prevención</h2>\n<p>Revisar los pies con regularidad ayuda a notar cambios a tiempo. Consúltanos si observas:</p>\n<ul>\n<li>heridas o ampollas que tardan en sanar;</li>\n<li>enrojecimiento, hinchazón o calor en la zona;</li>\n<li>cambios de color, mal olor o secreción;</li>\n<li>hormigueo o pérdida de sensibilidad.</li>\n</ul>\n<h2>Qué esperar en el consultorio</h2>\n<p>Te recibimos con calma, revisamos la zona, escuchamos tus dudas y te explicamos los cuidados y los siguientes pasos. Si tienes fiebre, dolor intenso o una herida que empeora rápido, acude a urgencias o llama al 911.</p>\n<p>Para recibir información detallada, escríbenos por WhatsApp al <a href=\"https://wa.me/526623533813?text=Hola%2C%20quiero%20informaci%C3%B3n%20detallada%20sobre%20podolog%C3%ADa%20o%20revisi%C3%B3n%20de%20pie%20diab%C3%A9tico%20en%20Servicios%20M%C3%A9dicos%20RISE.\" target=\"_blank\" rel=\"noopener\">662 353 3813</a>.</p>",
-      "body_words": 181,
+      "body_html": "<p>En el consultorio Servicios Médicos RISE, en Col. Constitución, revisamos el pie diabético en Hermosillo. Si vives con diabetes, mirar los pies con calma ayuda a notar a tiempo una herida, una ampolla o un cambio de color. Esta revisión complementa el control de tu diabetes; no lo sustituye.</p>\n<h2>Qué revisamos</h2>\n<p>El médico observa la piel, las uñas y la sensibilidad, te escucha y te deja indicaciones para el día a día. Si ya hay una herida, te decimos si corresponde curación y seguimiento aquí.</p>\n<h2>Señales para consultar</h2>\n<p>Escríbenos si notas:</p>\n<ul>\n<li>heridas o ampollas que tardan en sanar;</li>\n<li>enrojecimiento, hinchazón o calor en la zona;</li>\n<li>cambios de color, mal olor o secreción;</li>\n<li>hormigueo o pérdida de sensibilidad.</li>\n</ul>\n<h2>Si la herida no cierra</h2>\n<p>Una herida en el pie que no mejora necesita valoración pronto. En el mismo consultorio atendemos <a href=\"/servicios/heridas-avanzadas\">curación de heridas avanzadas</a>. Para el cuidado de pies y uñas sin que el motivo sea la diabetes, está la <a href=\"/servicios/podologia\">podología</a>.</p>\n<h2>Qué esperar en el consultorio</h2>\n<p>Te recibimos con calma, revisamos la zona y te explicamos los siguientes pasos. Si tienes fiebre, dolor intenso o una herida que empeora rápido, acude a urgencias o llama al 911.</p>\n<p>Estamos en C. Benito Juárez 177, Col. Constitución, de lunes a viernes de 9:00 a 13:00. Para agendar, escríbenos por WhatsApp al <a href=\"https://wa.me/526623533813?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20revisi%C3%B3n%20de%20pie%20diab%C3%A9tico%20en%20Servicios%20M%C3%A9dicos%20RISE.\" target=\"_blank\" rel=\"noopener\">662 353 3813</a>.</p>\n",
       "faqs": [
         {
-          "q": "¿Qué incluye la atención de podología?",
-          "a": "Incluye la revisión de tus pies y uñas y orientación sobre su cuidado. La podología se da en RISE y se agenda por WhatsApp; lo que se realiza depende de tu caso y de la valoración. Pide información detallada por WhatsApp al 662 353 3813."
+          "q": "¿Dónde atienden el pie diabético en Hermosillo?",
+          "a": "En el consultorio Servicios Médicos RISE, C. Benito Juárez 177, Col. Constitución, de lunes a viernes de 9:00 a 13:00."
         },
         {
-          "q": "¿Atienden pie diabético?",
-          "a": "Ofrecemos revisión y cuidado preventivo del pie en personas con diabetes. No sustituye el control médico de tu diabetes. Si tienes una herida o signos de alarma, escríbenos cuanto antes. Pide información detallada por WhatsApp al 662 353 3813."
+          "q": "¿Qué señales en los pies debo consultar si tengo diabetes?",
+          "a": "Consulta si ves heridas o ampollas que tardan en sanar, enrojecimiento, hinchazón o calor, cambios de color, mal olor o secreción, hormigueo o menos sensibilidad."
         },
         {
-          "q": "¿Cada cuánto debo revisar mis pies si tengo diabetes?",
-          "a": "Depende de tu caso, y el médico te indica la frecuencia adecuada. Como hábito, observa tus pies a diario en casa y consulta si notas cambios. Pide información detallada por WhatsApp al 662 353 3813."
+          "q": "¿Puedo pedir una revisión de pies si tengo diabetes?",
+          "a": "Sí. Revisamos el pie y te orientamos en el cuidado de cada día. No sustituye el control de tu diabetes."
+        },
+        {
+          "q": "¿Atienden una herida del pie que no cierra?",
+          "a": "El médico la valora. Si hace falta seguimiento, también curamos heridas avanzadas en el mismo consultorio."
         },
         {
           "q": "¿Necesito cita?",
-          "a": "Te recomendamos escribirnos por WhatsApp para confirmar disponibilidad antes de venir. Atendemos de lunes a viernes de 9:00 a 13:00 en C. Benito Juárez 177, Col. Constitución, Hermosillo. Pide información detallada al 662 353 3813."
+          "a": "Conviene escribir por WhatsApp al 662 353 3813 para confirmar que hay lugar antes de venir."
         }
       ],
       "cta": {
         "text": "Pide información por WhatsApp",
-        "wa_url": "https://wa.me/526623533813?text=Hola%2C%20quiero%20informaci%C3%B3n%20detallada%20sobre%20podolog%C3%ADa%20o%20revisi%C3%B3n%20de%20pie%20diab%C3%A9tico%20en%20Servicios%20M%C3%A9dicos%20RISE."
+        "wa_url": "https://wa.me/526623533813?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20revisi%C3%B3n%20de%20pie%20diab%C3%A9tico%20en%20Servicios%20M%C3%A9dicos%20RISE."
       },
-      "jsonld_faqpage": {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "¿Qué incluye la atención de podología?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Incluye la revisión de tus pies y uñas y orientación sobre su cuidado. La podología se da en RISE y se agenda por WhatsApp; lo que se realiza depende de tu caso y de la valoración. Pide información detallada por WhatsApp al 662 353 3813."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Atienden pie diabético?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Ofrecemos revisión y cuidado preventivo del pie en personas con diabetes. No sustituye el control médico de tu diabetes. Si tienes una herida o signos de alarma, escríbenos cuanto antes. Pide información detallada por WhatsApp al 662 353 3813."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Cada cuánto debo revisar mis pies si tengo diabetes?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Depende de tu caso, y el médico te indica la frecuencia adecuada. Como hábito, observa tus pies a diario en casa y consulta si notas cambios. Pide información detallada por WhatsApp al 662 353 3813."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Necesito cita?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Te recomendamos escribirnos por WhatsApp para confirmar disponibilidad antes de venir. Atendemos de lunes a viernes de 9:00 a 13:00 en C. Benito Juárez 177, Col. Constitución, Hermosillo. Pide información detallada al 662 353 3813."
-            }
-          }
-        ]
-      },
-      "jsonld_breadcrumb": {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Inicio",
-            "item": "https://serviciosmedicosrise.com/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Servicios",
-            "item": "https://serviciosmedicosrise.com/servicios"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Podología y pie diabético",
-            "item": "https://serviciosmedicosrise.com/servicios/podologia-pie-diabetico"
-          }
-        ]
-      },
-      "schema_note": "Service: serviceType «Podología y revisión de pie diabético». Sin medicalSpecialty hasta confirmar quién atiende.",
       "related": [
-        "curaciones",
-        "consulta-medicina-general",
-        "analisis-clinicos"
+        "heridas-avanzadas",
+        "podologia",
+        "consulta"
       ]
     },
     {
-      "key": "curaciones",
-      "name": "Curaciones",
-      "slug": "/servicios/curaciones",
-      "url": "https://serviciosmedicosrise.com/servicios/curaciones",
-      "title": "Curaciones de heridas en Hermosillo | Servicios Médicos RISE",
-      "meta": "Curaciones en Hermosillo, con valoración médica e indicaciones claras. Lunes a viernes de 9:00 a 13:00. Escríbenos por WhatsApp y te orientamos.",
-      "h1": "Curaciones en Hermosillo",
+      "key": "heridas-avanzadas",
+      "name": "Heridas avanzadas",
+      "slug": "/servicios/heridas-avanzadas",
+      "url": "https://serviciosmedicosrise.com/servicios/heridas-avanzadas",
+      "title": "Heridas que no cierran en Hermosillo | Consultorio RISE",
+      "meta": "Curación de heridas avanzadas y heridas que no cierran, en el consultorio médico RISE, Col. Constitución, Hermosillo. WhatsApp 662 353 3813.",
+      "h1": "Curación de heridas avanzadas en Hermosillo",
       "h2": [
-        "Qué puedes consultar",
-        "Qué esperar en el consultorio",
-        "Señales para consultar pronto"
+        "Cuándo consultar",
+        "Qué hacemos en el consultorio",
+        "Pie diabético y otras curaciones",
+        "Cuándo ir a urgencias"
       ],
-      "body_html": "<p>En Servicios Médicos RISE realizamos curaciones en Hermosillo, siempre con valoración del médico. Es un servicio pensado para quien necesita atender una herida o darle seguimiento con indicaciones claras.</p>\n<h2>Qué puedes consultar</h2>\n<p>Curaciones y el seguimiento de una herida que ya fue atendida. El médico valora cada caso y decide qué procede.</p>\n<h2>Qué esperar en el consultorio</h2>\n<p>Revisamos la zona, realizamos el cuidado que corresponda y te explicamos cómo mantenerla limpia y protegida en casa. Si tienes diabetes, consúltanos pronto cualquier herida, sobre todo en los pies.</p>\n<h2>Señales para consultar pronto</h2>\n<ul>\n<li>enrojecimiento que aumenta o hinchazón;</li>\n<li>calor, secreción o mal olor;</li>\n<li>fiebre o dolor que va en aumento.</li>\n</ul>\n<p>Heridas profundas, sangrado que no se detiene o lesiones graves requieren urgencias: acude o llama al 911.</p>\n<div class=\"tambien-realizamos\">\n<h3>También realizamos</h3>\n<ul>\n<li>Sueros</li>\n<li>Procedimientos menores</li>\n</ul>\n<p>Siempre según la valoración del médico.</p>\n</div>\n<p>Para recibir información detallada, escríbenos por WhatsApp al <a href=\"https://wa.me/526623533813?text=Hola%2C%20quiero%20informaci%C3%B3n%20detallada%20sobre%20curaciones%20en%20Servicios%20M%C3%A9dicos%20RISE.\" target=\"_blank\" rel=\"noopener\">662 353 3813</a>.</p>",
-      "body_words": 148,
+      "body_html": "<p>En el consultorio Servicios Médicos RISE atendemos la curación de heridas avanzadas en Hermosillo: heridas que no cierran, que tardan en sanar o que necesitan seguimiento. El médico valora cada caso y decide qué procede.</p>\n<h2>Cuándo consultar</h2>\n<p>Tiene sentido venir si una herida sigue abierta, se humedece, cambia de color o no mejora con el cuidado en casa. También si vives con diabetes y aparece una herida, sobre todo en el pie.</p>\n<h2>Qué hacemos en el consultorio</h2>\n<p>Revisamos la zona, realizamos la curación que corresponda y te explicamos cómo cuidarla entre visitas. Cuántas curaciones hacen falta depende de cómo evolucione la herida, y eso lo define el médico.</p>\n<h2>Pie diabético y otras curaciones</h2>\n<p>Si la herida está en el pie y tienes diabetes, revisa también <a href=\"/servicios/pie-diabetico\">pie diabético</a>. Para una curación puntual, sueros o un procedimiento menor, está la página de <a href=\"/servicios/curaciones\">curaciones</a>. Si no puedes acudir al consultorio, pregunta por la <a href=\"/servicios/consulta-a-domicilio\">consulta a domicilio</a>: el médico te dice si una visita alcanza o si necesitas venir.</p>\n<h2>Cuándo ir a urgencias</h2>\n<p>Fiebre, dolor que aumenta rápido, sangrado que no se detiene o una herida profunda son motivo de urgencias. Acude o llama al 911.</p>\n<p>Estamos en C. Benito Juárez 177, Col. Constitución. Escríbenos por WhatsApp al <a href=\"https://wa.me/526623533813?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20curaci%C3%B3n%20de%20heridas%20avanzadas%20en%20Servicios%20M%C3%A9dicos%20RISE.\" target=\"_blank\" rel=\"noopener\">662 353 3813</a>, de lunes a viernes de 9:00 a 13:00.</p>\n",
       "faqs": [
         {
-          "q": "¿Qué puedo consultar en una curación?",
-          "a": "Puedes consultar curaciones y el seguimiento de heridas ya atendidas. Las lesiones graves, profundas o con sangrado abundante deben ir a urgencias o al 911. Pide información detallada por WhatsApp al 662 353 3813."
+          "q": "¿Dónde curan heridas que no cierran en Hermosillo?",
+          "a": "En el consultorio Servicios Médicos RISE, C. Benito Juárez 177, Col. Constitución. El médico ve la herida y decide el seguimiento."
+        },
+        {
+          "q": "¿Qué entienden por herida avanzada?",
+          "a": "Una herida que no cierra, que tarda en sanar o que necesita varias curaciones. No todas son iguales: la valoración dice qué procede."
         },
         {
           "q": "¿Cuántas curaciones voy a necesitar?",
-          "a": "Depende de tu caso: del tipo de herida y de cómo evolucione. El médico te indicará si necesitas volver a revisión. Pide información detallada por WhatsApp al 662 353 3813."
+          "a": "Depende de la herida y de cómo vaya evolucionando. El médico te dice si hay que volver."
         },
         {
-          "q": "¿Puedo ir si tengo diabetes?",
-          "a": "Sí, y te recomendamos consultar pronto cualquier herida, especialmente en los pies, para que sea valorada. Te orientamos sobre cómo atenderte. Pide información detallada por WhatsApp al 662 353 3813."
+          "q": "¿Atienden heridas del pie en personas con diabetes?",
+          "a": "Sí, y conviene no esperar. Si vives con diabetes, también podemos revisar el pie en el consultorio."
         },
         {
           "q": "¿Necesito cita?",
-          "a": "Te recomendamos escribirnos por WhatsApp para confirmar disponibilidad antes de venir. Atendemos de lunes a viernes de 9:00 a 13:00 en C. Benito Juárez 177, Col. Constitución, Hermosillo. Pide información detallada al 662 353 3813."
+          "a": "Escribe por WhatsApp al 662 353 3813. Atendemos de lunes a viernes de 9:00 a 13:00."
         }
       ],
       "cta": {
         "text": "Pide información por WhatsApp",
-        "wa_url": "https://wa.me/526623533813?text=Hola%2C%20quiero%20informaci%C3%B3n%20detallada%20sobre%20curaciones%20en%20Servicios%20M%C3%A9dicos%20RISE."
+        "wa_url": "https://wa.me/526623533813?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20curaci%C3%B3n%20de%20heridas%20avanzadas%20en%20Servicios%20M%C3%A9dicos%20RISE."
       },
-      "jsonld_faqpage": {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "¿Qué puedo consultar en una curación?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Puedes consultar curaciones y el seguimiento de heridas ya atendidas. Las lesiones graves, profundas o con sangrado abundante deben ir a urgencias o al 911. Pide información detallada por WhatsApp al 662 353 3813."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Cuántas curaciones voy a necesitar?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Depende de tu caso: del tipo de herida y de cómo evolucione. El médico te indicará si necesitas volver a revisión. Pide información detallada por WhatsApp al 662 353 3813."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Puedo ir si tengo diabetes?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Sí, y te recomendamos consultar pronto cualquier herida, especialmente en los pies, para que sea valorada. Te orientamos sobre cómo atenderte. Pide información detallada por WhatsApp al 662 353 3813."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Necesito cita?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Te recomendamos escribirnos por WhatsApp para confirmar disponibilidad antes de venir. Atendemos de lunes a viernes de 9:00 a 13:00 en C. Benito Juárez 177, Col. Constitución, Hermosillo. Pide información detallada al 662 353 3813."
-            }
-          }
-        ]
-      },
-      "jsonld_breadcrumb": {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Inicio",
-            "item": "https://serviciosmedicosrise.com/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Servicios",
-            "item": "https://serviciosmedicosrise.com/servicios"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Curaciones",
-            "item": "https://serviciosmedicosrise.com/servicios/curaciones"
-          }
-        ]
-      },
-      "schema_note": "Service: serviceType «Curaciones».",
       "related": [
-        "podologia-pie-diabetico",
-        "yesos-puntos",
-        "consulta-medicina-general"
+        "pie-diabetico",
+        "curaciones",
+        "domicilio"
+      ]
+    },
+    {
+      "key": "podologia",
+      "name": "Podología",
+      "slug": "/servicios/podologia",
+      "url": "https://serviciosmedicosrise.com/servicios/podologia",
+      "title": "Podología en Hermosillo | Consultorio médico RISE",
+      "meta": "Podología en el consultorio médico RISE, Col. Constitución, Hermosillo: revisión de pies y uñas, según tu caso. WhatsApp 662 353 3813.",
+      "h1": "Podología en Hermosillo",
+      "h2": [
+        "Cuidado de pies y uñas",
+        "Si vives con diabetes",
+        "Qué esperar en el consultorio"
+      ],
+      "body_html": "<p>En el consultorio Servicios Médicos RISE ofrecemos podología en Hermosillo, en Col. Constitución. Revisamos pies y uñas y, según tu caso, te orientamos sobre el cuidado que corresponde. Se agenda por WhatsApp.</p>\n<h2>Cuidado de pies y uñas</h2>\n<p>Es una opción si tienes molestias en los pies o en las uñas, o si quieres una revisión. En la valoración se define qué procede. El médico te explica en la visita qué corresponde; no hay un paquete igual para todos.</p>\n<h2>Si vives con diabetes</h2>\n<p>La revisión del pie cuando hay diabetes tiene su propia atención. Puedes verla en <a href=\"/servicios/pie-diabetico\">pie diabético</a> y pedirla en la misma conversación.</p>\n<h2>Qué esperar en el consultorio</h2>\n<p>Te recibimos con calma, revisamos la zona, escuchamos tus dudas y te explicamos los cuidados. Si tienes fiebre, dolor intenso o una herida que empeora rápido, acude a urgencias o llama al 911.</p>\n<p>Estamos en C. Benito Juárez 177, de lunes a viernes de 9:00 a 13:00. Escríbenos por WhatsApp al <a href=\"https://wa.me/526623533813?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20podolog%C3%ADa%20en%20Servicios%20M%C3%A9dicos%20RISE.\" target=\"_blank\" rel=\"noopener\">662 353 3813</a>.</p>\n",
+      "faqs": [
+        {
+          "q": "¿Qué incluye la podología?",
+          "a": "La revisión de pies y uñas y orientación para cuidarlos. Lo que se hace depende de la valoración."
+        },
+        {
+          "q": "¿Dónde hay podología en la Col. Constitución?",
+          "a": "En el consultorio Servicios Médicos RISE, C. Benito Juárez 177, Hermosillo, de lunes a viernes de 9:00 a 13:00."
+        },
+        {
+          "q": "¿También revisan el pie diabético?",
+          "a": "Sí. Si vives con diabetes, esa revisión se atiende en el consultorio. Puedes pedirla en la misma conversación."
+        },
+        {
+          "q": "¿Necesito cita?",
+          "a": "Sí. Confirma por WhatsApp al 662 353 3813 antes de venir."
+        }
+      ],
+      "cta": {
+        "text": "Pide información por WhatsApp",
+        "wa_url": "https://wa.me/526623533813?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20podolog%C3%ADa%20en%20Servicios%20M%C3%A9dicos%20RISE."
+      },
+      "related": [
+        "pie-diabetico",
+        "heridas-avanzadas",
+        "consulta"
       ]
     },
     {
@@ -287,315 +265,91 @@
       "name": "Análisis clínicos",
       "slug": "/servicios/analisis-clinicos",
       "url": "https://serviciosmedicosrise.com/servicios/analisis-clinicos",
-      "title": "Análisis clínicos en Hermosillo | Servicios Médicos RISE",
-      "meta": "Análisis clínicos en Hermosillo: una variedad de estudios para apoyar tu valoración. Pide información detallada por WhatsApp 662 353 3813.",
+      "title": "Análisis clínicos en Hermosillo | Consultorio RISE",
+      "meta": "Análisis clínicos en el consultorio médico RISE, Col. Constitución, Hermosillo. El médico te orienta sobre el estudio. WhatsApp 662 353 3813.",
       "h1": "Análisis clínicos en Hermosillo",
       "h2": [
         "¿A quién le puede servir?",
         "Qué esperar en el consultorio",
         "Pregunta por el estudio que necesitas"
       ],
-      "body_html": "<p>En Servicios Médicos RISE puedes consultar por análisis clínicos en Hermosillo. Son estudios que ayudan al médico a conocer mejor tu estado de salud y a dar seguimiento a tu caso. Ofrecemos una variedad de estudios, y el médico te orienta sobre cuáles convienen según tu situación.</p>\n<h2>¿A quién le puede servir?</h2>\n<p>A personas que cuentan con una orden médica, que quieren dar seguimiento a su salud o que no saben qué estudio necesitan. Si tienes dudas, puedes comentarlo en una consulta de medicina general.</p>\n<h2>Qué esperar en el consultorio</h2>\n<p>Te explicamos cómo agendar y qué hacer antes de tu visita, porque algunos estudios requieren preparación previa. Después te indicamos los siguientes pasos para continuar con tu atención.</p>\n<h2>Pregunta por el estudio que necesitas</h2>\n<p>Escríbenos con el nombre del estudio, o con tu orden médica si la tienes, y te decimos cómo agendar.</p>\n<p>Para recibir información detallada, escríbenos por WhatsApp al <a href=\"https://wa.me/526623533813?text=Hola%2C%20quiero%20informaci%C3%B3n%20detallada%20sobre%20an%C3%A1lisis%20cl%C3%ADnicos%20en%20Servicios%20M%C3%A9dicos%20RISE.%20Me%20interesa%20el%20estudio%3A%20\" target=\"_blank\" rel=\"noopener\">662 353 3813</a>.</p>",
-      "body_words": 155,
+      "body_html": "<p>En el consultorio Servicios Médicos RISE, en Col. Constitución, puedes consultar por análisis clínicos en Hermosillo. Son estudios que ayudan al médico a conocer mejor tu estado de salud y a dar seguimiento a tu caso. Hay una variedad de estudios, y el médico te orienta sobre cuáles convienen según tu situación.</p>\n<h2>¿A quién le puede servir?</h2>\n<p>A personas que cuentan con una orden médica, que quieren dar seguimiento a su salud o que no saben qué estudio necesitan. Si tienes dudas, puedes comentarlo en una <a href=\"/servicios/consulta-medicina-general\">consulta de medicina general</a>.</p>\n<h2>Qué esperar en el consultorio</h2>\n<p>Te explicamos cómo agendar y qué hacer antes de tu visita, porque algunos estudios requieren preparación previa. Después te indicamos los siguientes pasos para continuar con tu atención.</p>\n<h2>Pregunta por el estudio que necesitas</h2>\n<p>Escríbenos con el nombre del estudio, o con tu orden médica si la tienes, y te decimos cómo agendar. No publicamos una lista cerrada ni plazos.</p>\n<p>Para recibir información, escríbenos por WhatsApp al <a href=\"https://wa.me/526623533813?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20an%C3%A1lisis%20cl%C3%ADnicos%20en%20Servicios%20M%C3%A9dicos%20RISE.%20Me%20interesa%20el%20estudio%3A%20\" target=\"_blank\" rel=\"noopener\">662 353 3813</a>.</p>\n",
       "faqs": [
         {
-          "q": "¿Qué análisis clínicos ofrecen?",
-          "a": "Ofrecemos una variedad de estudios para apoyar la valoración y el seguimiento de tu salud. Cuáles convienen depende de tu caso. Pregunta por el estudio que necesitas. Pide información detallada por WhatsApp al 662 353 3813."
+          "q": "¿Dónde me hago análisis clínicos en Hermosillo?",
+          "a": "En el consultorio Servicios Médicos RISE, C. Benito Juárez 177, Col. Constitución, de lunes a viernes de 9:00 a 13:00."
+        },
+        {
+          "q": "¿Puedo preguntar qué estudio necesito?",
+          "a": "Sí. En una consulta de medicina general el médico te orienta según tu caso."
         },
         {
           "q": "¿Necesito orden médica?",
-          "a": "Depende del estudio y de tu caso. Si tienes una orden, compártela; si no, el médico puede orientarte en consulta sobre qué estudios convienen. Pide información detallada por WhatsApp al 662 353 3813."
+          "a": "Depende del estudio. Si ya tienes orden, compártela. Si no, el médico puede orientarte en consulta."
         },
         {
           "q": "¿Hay que prepararse antes de un estudio?",
-          "a": "Algunos estudios requieren preparación previa y otros no; depende de cada caso. Te indicamos qué hacer antes de venir. Pide información detallada por WhatsApp al 662 353 3813."
+          "a": "Algunos estudios piden preparación y otros no. Te decimos qué hacer antes de tu visita."
         },
         {
           "q": "¿Necesito cita?",
-          "a": "Te recomendamos escribirnos por WhatsApp para confirmar disponibilidad antes de venir. Atendemos de lunes a viernes de 9:00 a 13:00 en C. Benito Juárez 177, Col. Constitución, Hermosillo. Pide información detallada al 662 353 3813."
+          "a": "Sí. Escribe por WhatsApp al 662 353 3813 para confirmar disponibilidad, de lunes a viernes de 9:00 a 13:00."
         }
       ],
       "cta": {
         "text": "Pregunta por el estudio que necesitas",
-        "wa_url": "https://wa.me/526623533813?text=Hola%2C%20quiero%20informaci%C3%B3n%20detallada%20sobre%20an%C3%A1lisis%20cl%C3%ADnicos%20en%20Servicios%20M%C3%A9dicos%20RISE.%20Me%20interesa%20el%20estudio%3A%20"
+        "wa_url": "https://wa.me/526623533813?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20an%C3%A1lisis%20cl%C3%ADnicos%20en%20Servicios%20M%C3%A9dicos%20RISE.%20Me%20interesa%20el%20estudio%3A%20"
       },
-      "jsonld_faqpage": {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "¿Qué análisis clínicos ofrecen?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Ofrecemos una variedad de estudios para apoyar la valoración y el seguimiento de tu salud. Cuáles convienen depende de tu caso. Pregunta por el estudio que necesitas. Pide información detallada por WhatsApp al 662 353 3813."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Necesito orden médica?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Depende del estudio y de tu caso. Si tienes una orden, compártela; si no, el médico puede orientarte en consulta sobre qué estudios convienen. Pide información detallada por WhatsApp al 662 353 3813."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Hay que prepararse antes de un estudio?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Algunos estudios requieren preparación previa y otros no; depende de cada caso. Te indicamos qué hacer antes de venir. Pide información detallada por WhatsApp al 662 353 3813."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Necesito cita?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Te recomendamos escribirnos por WhatsApp para confirmar disponibilidad antes de venir. Atendemos de lunes a viernes de 9:00 a 13:00 en C. Benito Juárez 177, Col. Constitución, Hermosillo. Pide información detallada al 662 353 3813."
-            }
-          }
-        ]
-      },
-      "jsonld_breadcrumb": {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Inicio",
-            "item": "https://serviciosmedicosrise.com/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Servicios",
-            "item": "https://serviciosmedicosrise.com/servicios"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Análisis clínicos",
-            "item": "https://serviciosmedicosrise.com/servicios/analisis-clinicos"
-          }
-        ]
-      },
-      "schema_note": "Service: serviceType «Análisis clínicos». No se publica nombre de laboratorio, lista de estudios ni plazos.",
       "related": [
-        "consulta-medicina-general",
-        "podologia-pie-diabetico",
+        "consulta",
+        "pie-diabetico",
         "antidoping"
       ]
     },
     {
-      "key": "antidoping",
-      "name": "Antidoping",
-      "slug": "/servicios/antidoping",
-      "url": "https://serviciosmedicosrise.com/servicios/antidoping",
-      "title": "Prueba antidoping en Hermosillo | Servicios Médicos RISE",
-      "meta": "Servicio de antidoping en Hermosillo. Resolvemos tus dudas con atención clara; pide información detallada por WhatsApp 662 353 3813.",
-      "h1": "Prueba antidoping en Hermosillo",
+      "key": "domicilio",
+      "name": "Consulta a domicilio",
+      "slug": "/servicios/consulta-a-domicilio",
+      "url": "https://serviciosmedicosrise.com/servicios/consulta-a-domicilio",
+      "title": "Médico a domicilio en Hermosillo | Consultorio RISE",
+      "meta": "Médico a domicilio en Hermosillo, desde el consultorio RISE en Col. Constitución. Se agenda por WhatsApp, de lunes a viernes de 9:00 a 13:00.",
+      "h1": "Médico a domicilio en Hermosillo",
       "h2": [
-        "¿Para quién es?",
-        "Qué esperar en el consultorio",
-        "Antes de venir"
+        "Qué puedes consultar",
+        "Cómo se agenda",
+        "El consultorio sigue en el mismo lugar"
       ],
-      "body_html": "<p>En Servicios Médicos RISE ofrecemos el servicio de antidoping en Hermosillo. Es una prueba que algunas empresas, escuelas o trámites piden como parte de un proceso, y aquí puedes resolver tus dudas con atención cercana y clara.</p>\n<h2>¿Para quién es?</h2>\n<p>Para personas que necesitan realizarse una prueba antidoping para un trámite, un trabajo u otro proceso y quieren saber cómo se atiende en el consultorio.</p>\n<h2>Qué esperar en el consultorio</h2>\n<p>Te atendemos en horario de consulta, resolvemos tus dudas y te explicamos cómo continuar. Conviene escribirnos antes de venir para confirmar disponibilidad y evitar esperas innecesarias.</p>\n<h2>Antes de venir</h2>\n<p>Cuéntanos por WhatsApp para qué necesitas la prueba y con gusto te damos la información del servicio según tu caso.</p>\n<p>Para recibir información detallada, escríbenos por WhatsApp al <a href=\"https://wa.me/526623533813?text=Hola%2C%20quiero%20informaci%C3%B3n%20detallada%20sobre%20el%20servicio%20de%20antidoping%20en%20Servicios%20M%C3%A9dicos%20RISE.\" target=\"_blank\" rel=\"noopener\">662 353 3813</a>.</p>",
-      "body_words": 131,
+      "body_html": "<p>Si no puedes acudir al consultorio, en Servicios Médicos RISE puedes pedir una consulta a domicilio en Hermosillo. Es una visita del médico para una valoración de medicina general. Se agenda por WhatsApp y el médico confirma si la visita aplica en tu caso.</p>\n<h2>Qué puedes consultar</h2>\n<p>Molestias, dudas de salud y seguimiento que el médico pueda atender en casa. Si tu caso se resuelve mejor en el consultorio, por ejemplo una curación, un estudio o un yeso, te lo decimos con claridad.</p>\n<h2>Cómo se agenda</h2>\n<p>Escríbenos por WhatsApp, cuéntanos qué necesitas y en qué colonia de Hermosillo estás. Confirmamos disponibilidad de lunes a viernes, en el horario del consultorio: de 9:00 a 13:00. Hay que agendar. No es un servicio de urgencias.</p>\n<h2>El consultorio sigue en el mismo lugar</h2>\n<p>La visita parte del consultorio en C. Benito Juárez 177, Col. Constitución. Si puedes venir, la <a href=\"/servicios/consulta-medicina-general\">consulta de medicina general</a> en el consultorio es la vía habitual.</p>\n<p>Ante una urgencia grave, acude a urgencias o llama al 911. Para pedir la visita, escríbenos por WhatsApp al <a href=\"https://wa.me/526623533813?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20consulta%20a%20domicilio%20en%20Servicios%20M%C3%A9dicos%20RISE.\" target=\"_blank\" rel=\"noopener\">662 353 3813</a>.</p>\n",
       "faqs": [
         {
-          "q": "¿Ofrecen pruebas antidoping?",
-          "a": "Sí, contamos con el servicio de antidoping en nuestro consultorio de Hermosillo. Los detalles dependen de lo que necesites, por eso te los compartimos de forma personalizada. Pide información detallada por WhatsApp al 662 353 3813."
+          "q": "¿Hay médico a domicilio en Hermosillo?",
+          "a": "Sí. Desde el consultorio Servicios Médicos RISE puedes pedir que el médico te visite en casa. Se agenda por WhatsApp y confirmamos si la visita aplica."
         },
         {
-          "q": "¿Qué necesito para hacerme la prueba?",
-          "a": "Depende de tu caso y de para qué la necesites. Te lo explicamos de forma personalizada antes de que vengas, para que llegues con la información correcta. Pide información detallada por WhatsApp al 662 353 3813."
+          "q": "¿En qué horario hacen visitas?",
+          "a": "De lunes a viernes, entre 9:00 y 13:00, que es el horario del consultorio. Hay que agendar. No es atención de urgencias."
         },
         {
-          "q": "¿Puedo preguntar antes de ir?",
-          "a": "Sí. Escríbenos, cuéntanos para qué necesitas la prueba y te orientamos antes de que vengas. Atendemos de lunes a viernes de 9:00 a 13:00. Pide información detallada por WhatsApp al 662 353 3813."
+          "q": "¿Cómo pido la consulta a domicilio?",
+          "a": "Escríbenos al 662 353 3813 con tu nombre, tu colonia en Hermosillo y el motivo. Te confirmamos antes de salir."
         },
         {
-          "q": "¿Necesito cita?",
-          "a": "Te recomendamos escribirnos por WhatsApp para confirmar disponibilidad antes de venir. Atendemos de lunes a viernes de 9:00 a 13:00 en C. Benito Juárez 177, Col. Constitución, Hermosillo. Pide información detallada al 662 353 3813."
+          "q": "¿Pueden curar una herida o quitar puntos en casa?",
+          "a": "Esas atenciones se valoran en el consultorio. Si no puedes venir, cuéntanos y el médico te dice si una visita a domicilio alcanza para tu caso."
+        },
+        {
+          "q": "¿La visita sustituye ir al consultorio?",
+          "a": "No siempre. Si el caso se atiende mejor en C. Benito Juárez 177, te lo decimos. La consulta en el consultorio sigue siendo la vía habitual."
         }
       ],
       "cta": {
-        "text": "Pide información por WhatsApp",
-        "wa_url": "https://wa.me/526623533813?text=Hola%2C%20quiero%20informaci%C3%B3n%20detallada%20sobre%20el%20servicio%20de%20antidoping%20en%20Servicios%20M%C3%A9dicos%20RISE."
+        "text": "Pide tu visita por WhatsApp",
+        "wa_url": "https://wa.me/526623533813?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20consulta%20a%20domicilio%20en%20Servicios%20M%C3%A9dicos%20RISE."
       },
-      "jsonld_faqpage": {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "¿Ofrecen pruebas antidoping?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Sí, contamos con el servicio de antidoping en nuestro consultorio de Hermosillo. Los detalles dependen de lo que necesites, por eso te los compartimos de forma personalizada. Pide información detallada por WhatsApp al 662 353 3813."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Qué necesito para hacerme la prueba?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Depende de tu caso y de para qué la necesites. Te lo explicamos de forma personalizada antes de que vengas, para que llegues con la información correcta. Pide información detallada por WhatsApp al 662 353 3813."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Puedo preguntar antes de ir?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Sí. Escríbenos, cuéntanos para qué necesitas la prueba y te orientamos antes de que vengas. Atendemos de lunes a viernes de 9:00 a 13:00. Pide información detallada por WhatsApp al 662 353 3813."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Necesito cita?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Te recomendamos escribirnos por WhatsApp para confirmar disponibilidad antes de venir. Atendemos de lunes a viernes de 9:00 a 13:00 en C. Benito Juárez 177, Col. Constitución, Hermosillo. Pide información detallada al 662 353 3813."
-            }
-          }
-        ]
-      },
-      "jsonld_breadcrumb": {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Inicio",
-            "item": "https://serviciosmedicosrise.com/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Servicios",
-            "item": "https://serviciosmedicosrise.com/servicios"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Antidoping",
-            "item": "https://serviciosmedicosrise.com/servicios/antidoping"
-          }
-        ]
-      },
-      "schema_note": "Service: serviceType «Prueba antidoping». No se publican detalles de la prueba.",
       "related": [
-        "analisis-clinicos",
-        "consulta-medicina-general"
-      ]
-    },
-    {
-      "key": "yesos",
-      "name": "Yesos, férulas y retiro de puntos",
-      "slug": "/servicios/yesos-puntos",
-      "url": "https://serviciosmedicosrise.com/servicios/yesos-puntos",
-      "title": "Yesos, férulas y retiro de puntos en Hermosillo | RISE",
-      "meta": "Colocación de yeso o férula y retiro de puntos en Hermosillo, con valoración del médico. Escríbenos por WhatsApp 662 353 3813 y te orientamos.",
-      "h1": "Yesos, férulas y retiro de puntos en Hermosillo",
-      "h2": [
-        "Yesos y férulas",
-        "Suturas y retiro de puntos",
-        "Qué esperar en el consultorio"
-      ],
-      "body_html": "<p>En Servicios Médicos RISE te atendemos en Hermosillo cuando necesitas inmovilización con yeso o férula, suturas (puntos) o retiro de puntos. Todo parte de una valoración del médico, quien decide qué procede según tu situación.</p>\n<h2>Yesos y férulas</h2>\n<p>La inmovilización ayuda a mantener estable la zona lesionada. El médico valora si es adecuada en tu caso y te da indicaciones de cuidado. Si sospechas una lesión grave, acude a urgencias o llama al 911.</p>\n<h2>Suturas y retiro de puntos</h2>\n<p>Valoramos la herida para saber si requiere puntos y, cuando corresponde, realizamos el retiro de puntos o suturas. Cada herida evoluciona distinto, por eso el médico te indica cuándo es el momento adecuado.</p>\n<h2>Qué esperar en el consultorio</h2>\n<p>Revisamos tu caso, te explicamos lo que procede y te damos indicaciones claras. Sangrado abundante, deformidad o dolor intenso son motivo de urgencias.</p>\n<p>Para recibir información detallada, escríbenos por WhatsApp al <a href=\"https://wa.me/526623533813?text=Hola%2C%20quiero%20informaci%C3%B3n%20detallada%20sobre%20yesos%2C%20f%C3%A9rulas%20o%20retiro%20de%20puntos%20en%20Servicios%20M%C3%A9dicos%20RISE.\" target=\"_blank\" rel=\"noopener\">662 353 3813</a>.</p>",
-      "body_words": 152,
-      "faqs": [
-        {
-          "q": "¿Ponen yesos o férulas?",
-          "a": "Ofrecemos colocación de yeso o férula para inmovilización, siempre tras la valoración del médico, quien decide si es adecuada en tu caso. En lesiones graves acude a urgencias o llama al 911. Pide información detallada por WhatsApp al 662 353 3813."
-        },
-        {
-          "q": "¿Pueden retirar mis puntos?",
-          "a": "Ofrecemos retiro de puntos o suturas. El médico valora la herida y decide si es el momento de retirarlos, según tu caso. Pide información detallada por WhatsApp al 662 353 3813."
-        },
-        {
-          "q": "¿Atienden heridas que necesitan puntos?",
-          "a": "Valoramos la herida para determinar si requiere suturas. Las heridas profundas, con sangrado abundante o de gravedad deben atenderse en urgencias o llamando al 911. Pide información detallada por WhatsApp al 662 353 3813."
-        },
-        {
-          "q": "¿Necesito cita?",
-          "a": "Te recomendamos escribirnos por WhatsApp para confirmar disponibilidad antes de venir. Atendemos de lunes a viernes de 9:00 a 13:00 en C. Benito Juárez 177, Col. Constitución, Hermosillo. Pide información detallada al 662 353 3813."
-        }
-      ],
-      "cta": {
-        "text": "Pide información por WhatsApp",
-        "wa_url": "https://wa.me/526623533813?text=Hola%2C%20quiero%20informaci%C3%B3n%20detallada%20sobre%20yesos%2C%20f%C3%A9rulas%20o%20retiro%20de%20puntos%20en%20Servicios%20M%C3%A9dicos%20RISE."
-      },
-      "jsonld_faqpage": {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "¿Ponen yesos o férulas?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Ofrecemos colocación de yeso o férula para inmovilización, siempre tras la valoración del médico, quien decide si es adecuada en tu caso. En lesiones graves acude a urgencias o llama al 911. Pide información detallada por WhatsApp al 662 353 3813."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Pueden retirar mis puntos?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Ofrecemos retiro de puntos o suturas. El médico valora la herida y decide si es el momento de retirarlos, según tu caso. Pide información detallada por WhatsApp al 662 353 3813."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Atienden heridas que necesitan puntos?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Valoramos la herida para determinar si requiere suturas. Las heridas profundas, con sangrado abundante o de gravedad deben atenderse en urgencias o llamando al 911. Pide información detallada por WhatsApp al 662 353 3813."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Necesito cita?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Te recomendamos escribirnos por WhatsApp para confirmar disponibilidad antes de venir. Atendemos de lunes a viernes de 9:00 a 13:00 en C. Benito Juárez 177, Col. Constitución, Hermosillo. Pide información detallada al 662 353 3813."
-            }
-          }
-        ]
-      },
-      "jsonld_breadcrumb": {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Inicio",
-            "item": "https://serviciosmedicosrise.com/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Servicios",
-            "item": "https://serviciosmedicosrise.com/servicios"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Yesos, férulas y retiro de puntos",
-            "item": "https://serviciosmedicosrise.com/servicios/yesos-puntos"
-          }
-        ]
-      },
-      "schema_note": "Service: serviceType «Inmovilización con yeso o férula; suturas y retiro de puntos». Valoración médica siempre.",
-      "related": [
-        "curaciones",
-        "consulta-medicina-general"
+        "consulta",
+        "heridas-avanzadas",
+        "pie-diabetico"
       ]
     },
     {
@@ -603,107 +357,179 @@
       "name": "Consulta de medicina general",
       "slug": "/servicios/consulta-medicina-general",
       "url": "https://serviciosmedicosrise.com/servicios/consulta-medicina-general",
-      "title": "Médico general en Hermosillo | Servicios Médicos RISE",
-      "meta": "Consulta de medicina general en Hermosillo con atención cercana y clara. Lunes a viernes de 9:00 a 13:00. Escríbenos por WhatsApp para agendar.",
-      "h1": "Consulta de medicina general en Hermosillo",
+      "title": "Médico general en Hermosillo | Consultorio RISE",
+      "meta": "Consulta de medicina general en el consultorio RISE, Col. Constitución, Hermosillo. Lun–Vie 9:00 a 13:00. WhatsApp 662 353 3813.",
+      "h1": "Médico general en Hermosillo",
       "h2": [
         "Qué puedes platicar en tu consulta",
         "Una visita clara y ordenada",
         "Importante"
       ],
-      "body_html": "<p>En Servicios Médicos RISE te atendemos en consulta de medicina general en Hermosillo, con tiempo para escucharte y resolver tus dudas. Es un buen punto de partida cuando no sabes con quién acudir o quieres una valoración de tu salud.</p>\n<h2>Qué puedes platicar en tu consulta</h2>\n<p>Puedes consultar por molestias, dudas sobre tu salud, seguimiento de indicaciones previas y orientación sobre estudios. El médico te explica y define el plan según tu caso. Cuando es necesario, te orientamos para acudir con otro especialista o servicio.</p>\n<h2>Una visita clara y ordenada</h2>\n<p>Agenda por WhatsApp, acude en horario de consulta y recibe indicaciones claras. Si necesitas curaciones, análisis clínicos o podología, también puedes preguntar por ellos en la misma conversación.</p>\n<h2>Importante</h2>\n<p>La consulta no sustituye la atención de urgencias. Ante una urgencia grave, acude a urgencias o llama al 911.</p>\n<p>Para recibir información detallada, escríbenos por WhatsApp al <a href=\"https://wa.me/526623533813?text=Hola%2C%20quiero%20agendar%20una%20consulta%20de%20medicina%20general%20en%20Servicios%20M%C3%A9dicos%20RISE.\" target=\"_blank\" rel=\"noopener\">662 353 3813</a>.</p>",
-      "body_words": 150,
+      "body_html": "<p>En el consultorio Servicios Médicos RISE, en Col. Constitución, te atendemos en consulta de medicina general en Hermosillo, con tiempo para escucharte y resolver tus dudas. Es un buen punto de partida cuando no sabes con quién acudir o quieres una valoración de tu salud.</p>\n<h2>Qué puedes platicar en tu consulta</h2>\n<p>Puedes consultar por molestias, dudas sobre tu salud, seguimiento de indicaciones previas y orientación sobre estudios. El médico te explica y define el plan según tu caso. Cuando es necesario, te orientamos para acudir con otro servicio.</p>\n<h2>Una visita clara y ordenada</h2>\n<p>Agenda por WhatsApp, acude de lunes a viernes de 9:00 a 13:00 y recibe indicaciones claras. En la misma conversación puedes preguntar por <a href=\"/servicios/pie-diabetico\">pie diabético</a>, <a href=\"/servicios/heridas-avanzadas\">heridas</a>, <a href=\"/servicios/podologia\">podología</a> o <a href=\"/servicios/analisis-clinicos\">análisis clínicos</a>. Si no puedes venir, pregunta por la <a href=\"/servicios/consulta-a-domicilio\">consulta a domicilio</a>.</p>\n<h2>Importante</h2>\n<p>La consulta no sustituye la atención de urgencias. Ante una urgencia grave, acude a urgencias o llama al 911.</p>\n<p>Para agendar, escríbenos por WhatsApp al <a href=\"https://wa.me/526623533813?text=Hola%2C%20quiero%20agendar%20una%20consulta%20de%20medicina%20general%20en%20Servicios%20M%C3%A9dicos%20RISE.\" target=\"_blank\" rel=\"noopener\">662 353 3813</a>.</p>\n",
       "faqs": [
         {
           "q": "¿Qué atiende el médico general?",
-          "a": "Atiende consultas de salud general: molestias, dudas y seguimiento. Si tu caso requiere otro especialista o estudios, te orientamos. El médico decide el plan según tu valoración. Pide información detallada por WhatsApp al 662 353 3813."
+          "a": "Consultas de salud general: molestias, dudas y seguimiento. Si tu caso requiere estudios u otro servicio, te orientamos. El plan sale de la valoración."
         },
         {
-          "q": "¿Necesito cita?",
-          "a": "Te recomendamos escribirnos por WhatsApp para confirmar disponibilidad antes de venir. Atendemos de lunes a viernes de 9:00 a 13:00 en C. Benito Juárez 177, Col. Constitución, Hermosillo. Pide información detallada al 662 353 3813."
+          "q": "¿Dónde está el consultorio?",
+          "a": "En C. Benito Juárez 177, Col. Constitución, 83150 Hermosillo. Atendemos de lunes a viernes de 9:00 a 13:00."
+        },
+        {
+          "q": "¿El médico puede ir a mi casa?",
+          "a": "Sí, puedes pedir consulta a domicilio en Hermosillo. Se agenda por WhatsApp y el médico confirma si la visita aplica."
         },
         {
           "q": "¿Qué debo llevar a la consulta?",
-          "a": "Si los tienes, lleva estudios previos o recetas, para que el médico cuente con más información. Si no los tienes, igual puedes escribirnos. Pide información detallada por WhatsApp al 662 353 3813."
+          "a": "Si los tienes, lleva estudios previos o recetas, para que el médico cuente con más información. Si no los tienes, igual puedes venir."
         },
         {
           "q": "¿Atienden urgencias?",
-          "a": "No somos un hospital ni un servicio de urgencias. Si tienes una urgencia grave, como dificultad para respirar o dolor fuerte en el pecho, acude a urgencias o llama al 911. Pide información detallada por WhatsApp al 662 353 3813."
+          "a": "No somos un hospital ni un servicio de urgencias. Si tienes una urgencia grave, como dificultad para respirar o dolor fuerte en el pecho, acude a urgencias o llama al 911."
         }
       ],
       "cta": {
         "text": "Agenda tu consulta por WhatsApp",
         "wa_url": "https://wa.me/526623533813?text=Hola%2C%20quiero%20agendar%20una%20consulta%20de%20medicina%20general%20en%20Servicios%20M%C3%A9dicos%20RISE."
       },
-      "jsonld_faqpage": {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "¿Qué atiende el médico general?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Atiende consultas de salud general: molestias, dudas y seguimiento. Si tu caso requiere otro especialista o estudios, te orientamos. El médico decide el plan según tu valoración. Pide información detallada por WhatsApp al 662 353 3813."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Necesito cita?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Te recomendamos escribirnos por WhatsApp para confirmar disponibilidad antes de venir. Atendemos de lunes a viernes de 9:00 a 13:00 en C. Benito Juárez 177, Col. Constitución, Hermosillo. Pide información detallada al 662 353 3813."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Qué debo llevar a la consulta?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Si los tienes, lleva estudios previos o recetas, para que el médico cuente con más información. Si no los tienes, igual puedes escribirnos. Pide información detallada por WhatsApp al 662 353 3813."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Atienden urgencias?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No somos un hospital ni un servicio de urgencias. Si tienes una urgencia grave, como dificultad para respirar o dolor fuerte en el pecho, acude a urgencias o llama al 911. Pide información detallada por WhatsApp al 662 353 3813."
-            }
-          }
-        ]
-      },
-      "jsonld_breadcrumb": {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Inicio",
-            "item": "https://serviciosmedicosrise.com/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Servicios",
-            "item": "https://serviciosmedicosrise.com/servicios"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Consulta de medicina general",
-            "item": "https://serviciosmedicosrise.com/servicios/consulta-medicina-general"
-          }
-        ]
-      },
-      "schema_note": "Service: serviceType «Consulta de medicina general».",
       "related": [
-        "podologia-pie-diabetico",
+        "domicilio",
+        "pie-diabetico",
+        "analisis",
+        "heridas-avanzadas"
+      ]
+    },
+    {
+      "key": "curaciones",
+      "name": "Curaciones",
+      "slug": "/servicios/curaciones",
+      "url": "https://serviciosmedicosrise.com/servicios/curaciones",
+      "title": "Curaciones de heridas en Hermosillo | Consultorio RISE",
+      "meta": "Curaciones en el consultorio RISE, Col. Constitución, Hermosillo. Si la herida no cierra, pregunta por heridas avanzadas. WhatsApp 662 353 3813.",
+      "h1": "Curaciones de heridas en Hermosillo",
+      "h2": [
+        "Qué puedes consultar",
+        "Qué esperar en el consultorio",
+        "Señales para consultar pronto"
+      ],
+      "body_html": "<p>En el consultorio Servicios Médicos RISE, en Col. Constitución, realizamos curaciones en Hermosillo, siempre con valoración del médico. Sirve para atender una herida o darle seguimiento con indicaciones claras.</p>\n<p>Si la herida no cierra, tarda en sanar o va a necesitar varias curaciones, mira <a href=\"/servicios/heridas-avanzadas\">curación de heridas avanzadas</a>. Si vives con diabetes y la herida está en el pie, también revisamos el <a href=\"/servicios/pie-diabetico\">pie diabético</a>.</p>\n<h2>Qué puedes consultar</h2>\n<p>Curaciones y el seguimiento de una herida que ya fue atendida. El médico valora cada caso y decide qué procede.</p>\n<h2>Qué esperar en el consultorio</h2>\n<p>Revisamos la zona, realizamos el cuidado que corresponda y te explicamos cómo mantenerla limpia y protegida en casa. Si tienes diabetes, consúltanos pronto cualquier herida, sobre todo en los pies.</p>\n<h2>Señales para consultar pronto</h2>\n<ul>\n<li>enrojecimiento que aumenta o hinchazón;</li>\n<li>calor, secreción o mal olor;</li>\n<li>fiebre o dolor que va en aumento.</li>\n</ul>\n<p>Heridas profundas, sangrado que no se detiene o lesiones graves requieren urgencias: acude o llama al 911.</p>\n<div class=\"tambien-realizamos\">\n<h3>También realizamos</h3>\n<ul>\n<li>Sueros</li>\n<li>Procedimientos menores</li>\n</ul>\n<p>Siempre según la valoración del médico.</p>\n</div>\n<p>Para recibir información, escríbenos por WhatsApp al <a href=\"https://wa.me/526623533813?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20curaciones%20en%20Servicios%20M%C3%A9dicos%20RISE.\" target=\"_blank\" rel=\"noopener\">662 353 3813</a>.</p>\n",
+      "faqs": [
+        {
+          "q": "¿Qué puedo consultar en una curación?",
+          "a": "Curaciones y el seguimiento de heridas ya atendidas. Las lesiones graves, profundas o con sangrado abundante deben ir a urgencias o al 911."
+        },
+        {
+          "q": "¿Qué hago si la herida no cierra?",
+          "a": "Pide valoración. Si necesita seguimiento, en el consultorio también atendemos curación de heridas avanzadas."
+        },
+        {
+          "q": "¿Cuántas curaciones voy a necesitar?",
+          "a": "Depende de tu caso: del tipo de herida y de cómo evolucione. El médico te indica si necesitas volver."
+        },
+        {
+          "q": "¿Puedo ir si tengo diabetes?",
+          "a": "Sí, y conviene consultar pronto cualquier herida, especialmente en los pies, para que sea valorada."
+        },
+        {
+          "q": "¿Necesito cita?",
+          "a": "Conviene escribir por WhatsApp al 662 353 3813 antes de venir. Atendemos de lunes a viernes de 9:00 a 13:00 en Col. Constitución."
+        }
+      ],
+      "cta": {
+        "text": "Pide información por WhatsApp",
+        "wa_url": "https://wa.me/526623533813?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20curaciones%20en%20Servicios%20M%C3%A9dicos%20RISE."
+      },
+      "related": [
+        "heridas-avanzadas",
+        "pie-diabetico",
+        "yesos"
+      ]
+    },
+    {
+      "key": "antidoping",
+      "name": "Antidoping",
+      "slug": "/servicios/antidoping",
+      "url": "https://serviciosmedicosrise.com/servicios/antidoping",
+      "title": "Prueba antidoping en Hermosillo | Consultorio RISE",
+      "meta": "Prueba antidoping en el consultorio RISE, Col. Constitución, Hermosillo. Pregunta por WhatsApp al 662 353 3813 cómo es el proceso.",
+      "h1": "Prueba antidoping en Hermosillo",
+      "h2": [
+        "¿Para quién es?",
+        "Qué esperar en el consultorio",
+        "Antes de venir"
+      ],
+      "body_html": "<p>En el consultorio Servicios Médicos RISE, en Col. Constitución, ofrecemos la prueba antidoping en Hermosillo. Es una prueba que algunas empresas, escuelas o trámites piden como parte de un proceso, y aquí puedes resolver tus dudas con atención cercana y clara.</p>\n<h2>¿Para quién es?</h2>\n<p>Para personas que necesitan realizarse una prueba antidoping para un trámite, un trabajo u otro proceso y quieren saber cómo se atiende en el consultorio.</p>\n<h2>Qué esperar en el consultorio</h2>\n<p>Te atendemos en horario de consulta, resolvemos tus dudas y te explicamos cómo continuar. Conviene escribirnos antes de venir para confirmar disponibilidad y evitar esperas innecesarias.</p>\n<h2>Antes de venir</h2>\n<p>Cuéntanos por WhatsApp para qué necesitas la prueba y te damos la información del servicio según tu caso. El detalle se comparte de forma personalizada; no lo publicamos en el sitio.</p>\n<p>Escríbenos por WhatsApp al <a href=\"https://wa.me/526623533813?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20servicio%20de%20antidoping%20en%20Servicios%20M%C3%A9dicos%20RISE.\" target=\"_blank\" rel=\"noopener\">662 353 3813</a>.</p>\n",
+      "faqs": [
+        {
+          "q": "¿Dónde me hago una prueba antidoping en Hermosillo?",
+          "a": "En el consultorio Servicios Médicos RISE, C. Benito Juárez 177, Col. Constitución, de lunes a viernes de 9:00 a 13:00. Escribe antes de venir para saber cómo es el proceso."
+        },
+        {
+          "q": "¿Para qué se pide una prueba antidoping?",
+          "a": "Algunas empresas, escuelas o trámites la solicitan. Cuéntanos para qué la necesitas y te damos la información del servicio."
+        },
+        {
+          "q": "¿Qué necesito para hacerme la prueba?",
+          "a": "Depende de tu caso y de para qué la necesites. Te lo explicamos antes de que vengas, para que llegues con la información correcta."
+        },
+        {
+          "q": "¿Necesito cita?",
+          "a": "Sí. Escribe por WhatsApp al 662 353 3813 para confirmar disponibilidad, de lunes a viernes de 9:00 a 13:00."
+        }
+      ],
+      "cta": {
+        "text": "Pide información por WhatsApp",
+        "wa_url": "https://wa.me/526623533813?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20servicio%20de%20antidoping%20en%20Servicios%20M%C3%A9dicos%20RISE."
+      },
+      "related": [
+        "analisis",
+        "consulta"
+      ]
+    },
+    {
+      "key": "yesos",
+      "name": "Yesos, férulas y retiro de puntos",
+      "slug": "/servicios/yesos-puntos",
+      "url": "https://serviciosmedicosrise.com/servicios/yesos-puntos",
+      "title": "Yesos y retiro de puntos en Hermosillo | Consultorio RISE",
+      "meta": "Yeso, férula y retiro de puntos en el consultorio RISE, Col. Constitución, Hermosillo, con valoración del médico. WhatsApp 662 353 3813.",
+      "h1": "Yesos, férulas y retiro de puntos en Hermosillo",
+      "h2": [
+        "Yesos y férulas",
+        "Suturas y retiro de puntos",
+        "Qué esperar en el consultorio"
+      ],
+      "body_html": "<p>En el consultorio Servicios Médicos RISE, en Col. Constitución, te atendemos en Hermosillo cuando necesitas inmovilización con yeso o férula, suturas (puntos) o retiro de puntos. Todo parte de una valoración del médico, quien decide qué procede según tu situación.</p>\n<h2>Yesos y férulas</h2>\n<p>La inmovilización ayuda a mantener estable la zona lesionada. El médico valora si es adecuada en tu caso y te da indicaciones de cuidado. Si sospechas una lesión grave, acude a urgencias o llama al 911.</p>\n<h2>Suturas y retiro de puntos</h2>\n<p>Valoramos la herida para saber si requiere puntos y, cuando corresponde, realizamos el retiro de puntos o suturas. Cada herida evoluciona distinto, por eso el médico te indica cuándo es el momento adecuado.</p>\n<h2>Qué esperar en el consultorio</h2>\n<p>Revisamos tu caso, te explicamos lo que procede y te damos indicaciones claras. Sangrado abundante, deformidad o dolor intenso son motivo de urgencias.</p>\n<p>El yeso y el retiro de puntos se valoran en el consultorio. Si no puedes acudir, pregunta por la <a href=\"/servicios/consulta-a-domicilio\">consulta a domicilio</a>: el médico te dice si una visita aplica. La curación de una herida que no cierra está en <a href=\"/servicios/heridas-avanzadas\">heridas avanzadas</a>.</p>\n<p>Para recibir información, escríbenos por WhatsApp al <a href=\"https://wa.me/526623533813?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20yesos%2C%20f%C3%A9rulas%20o%20retiro%20de%20puntos%20en%20Servicios%20M%C3%A9dicos%20RISE.\" target=\"_blank\" rel=\"noopener\">662 353 3813</a>.</p>\n",
+      "faqs": [
+        {
+          "q": "¿Dónde puedo retirarme los puntos en Hermosillo?",
+          "a": "En el consultorio Servicios Médicos RISE, C. Benito Juárez 177, Col. Constitución. El médico valora la herida y decide si es el momento de retirarlos."
+        },
+        {
+          "q": "¿Dónde enyesan en Hermosillo?",
+          "a": "En el consultorio Servicios Médicos RISE colocamos yeso o férula, siempre tras la valoración del médico."
+        },
+        {
+          "q": "¿Atienden heridas que necesitan puntos?",
+          "a": "Valoramos la herida para ver si requiere sutura. Las heridas profundas, con sangrado abundante o de gravedad, deben atenderse en urgencias o llamando al 911."
+        },
+        {
+          "q": "¿Y si no puedo ir al consultorio?",
+          "a": "El retiro de puntos y el yeso se valoran en el consultorio. Si no puedes acudir, pregunta por la consulta a domicilio: el médico te dice si una visita aplica."
+        },
+        {
+          "q": "¿Necesito cita?",
+          "a": "Conviene escribir por WhatsApp al 662 353 3813 antes de venir. Atendemos de lunes a viernes de 9:00 a 13:00."
+        }
+      ],
+      "cta": {
+        "text": "Pide información por WhatsApp",
+        "wa_url": "https://wa.me/526623533813?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20yesos%2C%20f%C3%A9rulas%20o%20retiro%20de%20puntos%20en%20Servicios%20M%C3%A9dicos%20RISE."
+      },
+      "related": [
         "curaciones",
-        "analisis-clinicos",
-        "antidoping",
-        "yesos-puntos"
+        "heridas-avanzadas",
+        "consulta"
       ]
     }
   ],
@@ -820,7 +646,7 @@
       {
         "tema": "Cuidado de tus pies",
         "texto": "¿Vives con diabetes? Revisar tus pies con regularidad ayuda a notar cambios a tiempo. En Servicios Médicos RISE ofrecemos revisión y cuidado preventivo. Pide información detallada por WhatsApp al 662 353 3813.",
-        "boton": "Botón: «Más información» (a /servicios/podologia-pie-diabetico)"
+        "boton": "Botón: «Más información» (a /servicios/pie-diabetico)"
       },
       {
         "tema": "Análisis clínicos",
@@ -872,7 +698,7 @@
     },
     {
       "estado": "abierto",
-      "texto": "11. Imagen OG (1200×630) y fotos reales (consultorio, fachada) para la ficha y el sitio."
+      "texto": "11. Imagen OG 1200×630 ya está en el sitio (og-consultorio-rise.png). Fotos reales del consultorio y la fachada siguen pendientes de JP."
     }
   ],
   "keywords": [
@@ -893,17 +719,17 @@
     },
     {
       "query": "podología Hermosillo",
-      "page": "/servicios/podologia-pie-diabetico",
+      "page": "/servicios/podologia",
       "note": "Competencia alta."
     },
     {
       "query": "podólogo Hermosillo",
-      "page": "/servicios/podologia-pie-diabetico",
+      "page": "/servicios/podologia",
       "note": "Usar «podólogo» en texto solo si JP confirma el perfil de quien atiende."
     },
     {
       "query": "pie diabético Hermosillo",
-      "page": "/servicios/podologia-pie-diabetico",
+      "page": "/servicios/pie-diabetico",
       "note": ""
     },
     {
@@ -913,8 +739,8 @@
     },
     {
       "query": "curación de heridas Hermosillo",
-      "page": "/servicios/curaciones",
-      "note": ""
+      "page": "/servicios/heridas-avanzadas",
+      "note": "Página de heridas avanzadas. Las curaciones generales siguen en /servicios/curaciones."
     },
     {
       "query": "análisis clínicos Hermosillo",
@@ -950,6 +776,16 @@
       "query": "retiro de puntos Hermosillo",
       "page": "/servicios/yesos-puntos",
       "note": ""
+    },
+    {
+      "query": "heridas que no cierran Hermosillo",
+      "page": "/servicios/heridas-avanzadas",
+      "note": "Prioridad 2. Sin prometer técnicas que el consultorio no describe."
+    },
+    {
+      "query": "médico a domicilio Hermosillo",
+      "page": "/servicios/consulta-a-domicilio",
+      "note": "Prioridad 5. Horario del consultorio; no es urgencias."
     }
   ]
 }
