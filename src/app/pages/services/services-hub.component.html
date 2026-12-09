@@ -1,13 +1,13 @@
 <main class="service-layout" aria-labelledby="servicios-h1">
   <nav aria-label="Migas de pan" class="mb-8 text-sm text-muted"><a href="/" class="hover:text-brand-dark">Inicio</a> <span aria-hidden="true">›</span> Servicios</nav>
   <div class="service-header">
-    <div><p class="rise-eyebrow">Servicios en Hermosillo</p><h1 id="servicios-h1">Servicios médicos en Hermosillo</h1><p class="hero-support">Conoce los servicios de Servicios Médicos RISE y escríbenos por WhatsApp para recibir información detallada.</p></div>
+    <div><p class="rise-eyebrow">Consultorio médico en Hermosillo</p><h1 id="servicios-h1">{{ hub.h1 }}</h1><p class="hero-support">{{ hub.intro }}</p></div>
     <img class="service-photo" src="/fondo.webp" width="1280" height="960" alt="Consultorio de Servicios Médicos RISE" />
   </div>
   <section aria-labelledby="servicios-disponibles">
     <div class="rise-section-heading"><p class="rise-eyebrow">Lo que hacemos</p><h2 id="servicios-disponibles">Servicios disponibles</h2></div>
     <div class="service-grid">
-      <app-service-card *ngFor="let card of cards; let i = index" [card]="card" [number]="'0' + (i + 1)"></app-service-card>
+      <app-service-card *ngFor="let card of cards; let i = index" [card]="card" [number]="(i + 1).toString().padStart(2, '0')"></app-service-card>
     </div>
   </section>
   <aside class="mt-12" [innerHTML]="whereWhenHtml"></aside>

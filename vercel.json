@@ -20,6 +20,33 @@
           "value": "noindex, nofollow"
         }
       ]
+    },
+    {
+      "source": "/experiencia",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/agenda",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/contacto",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
     }
   ],
   "rewrites": [
@@ -30,18 +57,6 @@
     {
       "source": "/admin/(.*)",
       "destination": "/admin-shell"
-    },
-    {
-      "source": "/experiencia",
-      "destination": "/index.csr"
-    },
-    {
-      "source": "/agenda",
-      "destination": "/index.csr"
-    },
-    {
-      "source": "/contacto",
-      "destination": "/index.csr"
     }
   ],
   "redirects": [
@@ -51,8 +66,33 @@
       "permanent": true
     },
     {
+      "source": "/servicios/podologia-pie-diabetico",
+      "destination": "/servicios/pie-diabetico",
+      "permanent": true
+    },
+    {
       "source": "/servicios/podologia-pie-diabetico/",
-      "destination": "/servicios/podologia-pie-diabetico",
+      "destination": "/servicios/pie-diabetico",
+      "permanent": true
+    },
+    {
+      "source": "/servicios/pie-diabetico/",
+      "destination": "/servicios/pie-diabetico",
+      "permanent": true
+    },
+    {
+      "source": "/servicios/heridas-avanzadas/",
+      "destination": "/servicios/heridas-avanzadas",
+      "permanent": true
+    },
+    {
+      "source": "/servicios/podologia/",
+      "destination": "/servicios/podologia",
+      "permanent": true
+    },
+    {
+      "source": "/servicios/consulta-a-domicilio/",
+      "destination": "/servicios/consulta-a-domicilio",
       "permanent": true
     },
     {

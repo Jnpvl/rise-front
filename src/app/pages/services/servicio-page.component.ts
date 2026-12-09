@@ -19,7 +19,8 @@ export class ServicioPageComponent implements OnInit {
     const slug = `/servicios/${this.route.snapshot.paramMap.get('slug') ?? ''}`;
     this.page = seoCopy.pages.find((candidate) => candidate.slug === slug) ?? seoCopy.pages[0];
     this.relatedPages = this.page.related
-      .map((key) => seoCopy.pages.find((candidate) => candidate.key === key))
+      .map((key) => seoCopy.pages.find((candidate) =>
+        candidate.key === key || candidate.slug === key || candidate.slug === `/servicios/${key}`))
       .filter((candidate): candidate is ServicePage => !!candidate);
   }
 }

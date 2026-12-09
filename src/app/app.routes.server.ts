@@ -1,13 +1,7 @@
 import { RenderMode, ServerRoute } from '@angular/ssr';
+import { seoCopy } from './data/servicios-data';
 
-const prerenderedServiceSlugs = [
-  'podologia-pie-diabetico',
-  'curaciones',
-  'analisis-clinicos',
-  'antidoping',
-  'yesos-puntos',
-  'consulta-medicina-general',
-];
+const prerenderedServiceSlugs = seoCopy.pages.map((page) => page.slug.replace(/^\/servicios\//, ''));
 
 export const serverRoutes: ServerRoute[] = [
   { path: '', renderMode: RenderMode.Prerender },
@@ -19,9 +13,9 @@ export const serverRoutes: ServerRoute[] = [
       return prerenderedServiceSlugs.map((slug) => ({ slug }));
     },
   },
-  { path: 'experiencia', renderMode: RenderMode.Client },
-  { path: 'agenda', renderMode: RenderMode.Client },
-  { path: 'contacto', renderMode: RenderMode.Client },
+  { path: 'experiencia', renderMode: RenderMode.Prerender },
+  { path: 'agenda', renderMode: RenderMode.Prerender },
+  { path: 'contacto', renderMode: RenderMode.Prerender },
   { path: 'aviso-de-privacidad', renderMode: RenderMode.Prerender },
   { path: 'terminos', renderMode: RenderMode.Prerender },
   { path: 'admin', renderMode: RenderMode.Client },

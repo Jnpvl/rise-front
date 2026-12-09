@@ -6,7 +6,12 @@ import { CLINIC_FACEBOOK, CLINIC_INSTAGRAM } from './clinic-defaults';
 import { LEGAL_PAGES, LegalPage } from '../data/legal-pages';
 
 const SITE_URL = 'https://serviciosmedicosrise.com';
-const OG_IMAGE = `${SITE_URL}/logo-clear.png`;
+const OG_IMAGE = `${SITE_URL}/og-consultorio-rise.png`;
+const OG_IMAGE_ALT = 'Servicios Médicos RISE, consultorio médico en Hermosillo';
+const OG_WIDTH = '1200';
+const OG_HEIGHT = '630';
+
+const SECTION_ALIASES = new Set(['/experiencia', '/agenda', '/contacto']);
 
 export interface RouteSeo {
   title: string;
@@ -32,13 +37,15 @@ export class SeoService {
           noindex: true,
           canonicalPath: null,
         }
-      : legal
-        ? this.legalSeo(legal)
-        : service
-          ? this.serviceSeo(service)
-        : cleanPath === '/servicios'
-          ? this.hubSeo()
-          : this.homeSeo(cleanPath === '/');
+      : SECTION_ALIASES.has(cleanPath)
+        ? this.sectionSeo()
+        : legal
+          ? this.legalSeo(legal)
+          : service
+            ? this.serviceSeo(service)
+            : cleanPath === '/servicios'
+              ? this.hubSeo()
+              : this.homeSeo(cleanPath === '/');
 
     this.set(routeSeo);
   }
@@ -63,6 +70,9 @@ export class SeoService {
         'og:description',
         'og:url',
         'og:image',
+        'og:image:width',
+        'og:image:height',
+        'og:image:alt',
       ]) {
         this.removeMetaProperty(property);
       }
@@ -78,7 +88,10 @@ export class SeoService {
     this.updateProperty('og:description', routeSeo.description ?? '');
     this.updateProperty('og:url', `${SITE_URL}${routeSeo.canonicalPath === '/' ? '/' : routeSeo.canonicalPath}`);
     this.updateProperty('og:image', OG_IMAGE);
-    this.updateMeta('twitter:card', 'summary');
+    this.updateProperty('og:image:width', OG_WIDTH);
+    this.updateProperty('og:image:height', OG_HEIGHT);
+    this.updateProperty('og:image:alt', OG_IMAGE_ALT);
+    this.updateMeta('twitter:card', 'summary_large_image');
     this.updateMeta('twitter:title', routeSeo.title);
     this.updateMeta('twitter:description', routeSeo.description ?? '');
     this.updateMeta('twitter:image', OG_IMAGE);
@@ -97,10 +110,20 @@ export class SeoService {
     };
   }
 
+  private sectionSeo(): RouteSeo {
+    return {
+      title: seoCopy.home.title,
+      description: seoCopy.home.meta,
+      canonicalPath: '/',
+      noindex: true,
+      jsonLd: [],
+    };
+  }
+
   private hubSeo(): RouteSeo {
     return {
-      title: 'Servicios médicos en Hermosillo | Servicios RISE',
-      description: 'Consulta general, podología, curaciones, análisis clínicos, antidoping y más en Servicios Médicos RISE, Hermosillo. Escríbenos por WhatsApp.',
+      title: seoCopy.hub.title,
+      description: seoCopy.hub.meta,
       canonicalPath: '/servicios',
       jsonLd: [{
         '@context': 'https://schema.org',
@@ -126,7 +149,34 @@ export class SeoService {
       title: page.title,
       description: page.meta,
       canonicalPath: page.slug,
-      jsonLd: [page.jsonld_faqpage, page.jsonld_breadcrumb],
+      jsonLd: [this.faqJsonLd(page), this.breadcrumbJsonLd(page)],
+    };
+  }
+
+  private faqJsonLd(page: ServicePage) {
+    return {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: page.faqs.map((faq) => ({
+        '@type': 'Question',
+        name: faq.q,
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: faq.a,
+        },
+      })),
+    };
+  }
+
+  private breadcrumbJsonLd(page: ServicePage) {
+    return {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Inicio', item: `${SITE_URL}/` },
+        { '@type': 'ListItem', position: 2, name: 'Servicios', item: `${SITE_URL}/servicios` },
+        { '@type': 'ListItem', position: 3, name: page.name, item: `${SITE_URL}${page.slug}` },
+      ],
     };
   }
 

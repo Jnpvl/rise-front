@@ -12,5 +12,6 @@ import { seoCopy } from '../../data/servicios-data';
 })
 export class ServicesHubComponent {
   readonly cards = HOME_COPY.tarjetas;
+  readonly hub = seoCopy.hub;
   readonly whereWhenHtml = seoCopy.donde_cuando_html;
 }
