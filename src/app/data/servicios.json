@@ -10,7 +10,7 @@
   "donde_cuando_html": "<aside class=\"donde-cuando\">\n  <h3>Dónde y cuándo</h3>\n  <p><strong>Servicios Médicos RISE</strong><br>\n  C. Benito Juárez 177, Col. Constitución, 83150 Hermosillo, Sonora.<br>\n  Lunes a viernes de 9:00 a 13:00.<br>\n  WhatsApp y teléfono: <a href=\"tel:+526623533813\">662 353 3813</a><br>\n  Correo: <a href=\"mailto:serviciomedicorise@gmail.com\">serviciomedicorise@gmail.com</a></p>\n  <p><a class=\"btn-wa\" href=\"https://wa.me/526623533813\" target=\"_blank\" rel=\"noopener\">Escríbenos por WhatsApp</a></p>\n</aside>",
   "home": {
     "title": "Servicios Médicos RISE | Consultorio médico en Hermosillo",
-    "meta": "Consultorio médico en Col. Constitución, Hermosillo: pie diabético, heridas avanzadas, podología, análisis clínicos y médico a domicilio. WhatsApp 662 353 3813.",
+    "meta": "Consultorio médico en Col. Constitución, Hermosillo: pie diabético, heridas avanzadas, podología, análisis clínicos y médico a domicilio. Te esperamos.",
     "h1": "Servicios Médicos RISE, consultorio médico en Hermosillo",
     "intro": [
       "Levántate, recupérate, mejora. En el consultorio Servicios Médicos RISE te recibimos con atención cercana, en Col. Constitución, Hermosillo.",
@@ -118,7 +118,7 @@
     }
   },
   "hub": {
-    "title": "Servicios del consultorio médico RISE en Hermosillo",
+    "title": "Servicios médicos en Hermosillo | Consultorio RISE",
     "meta": "Pie diabético, heridas avanzadas, podología, análisis clínicos y médico a domicilio en el consultorio RISE, Col. Constitución, Hermosillo.",
     "h1": "Servicios del consultorio médico en Hermosillo",
     "intro": "En Col. Constitución atendemos pie diabético, curación de heridas avanzadas, podología, análisis clínicos y consulta a domicilio. También medicina general, curaciones, antidoping y yesos o retiro de puntos."
@@ -130,7 +130,7 @@
       "slug": "/servicios/pie-diabetico",
       "url": "https://serviciosmedicosrise.com/servicios/pie-diabetico",
       "title": "Pie diabético en Hermosillo | Consultorio médico RISE",
-      "meta": "Revisión de pie diabético en el consultorio médico RISE, Col. Constitución, Hermosillo. Si una herida del pie no cierra, la valoramos. WhatsApp 662 353 3813.",
+      "meta": "Revisión de pie diabético en el consultorio médico RISE, Col. Constitución, Hermosillo. Si una herida del pie no cierra, la valoramos con el médico.",
       "h1": "Pie diabético en Hermosillo",
       "h2": [
         "Qué revisamos",
@@ -176,8 +176,8 @@
       "name": "Heridas avanzadas",
       "slug": "/servicios/heridas-avanzadas",
       "url": "https://serviciosmedicosrise.com/servicios/heridas-avanzadas",
-      "title": "Heridas que no cierran en Hermosillo | Consultorio RISE",
-      "meta": "Curación de heridas avanzadas y heridas que no cierran, en el consultorio médico RISE, Col. Constitución, Hermosillo. WhatsApp 662 353 3813.",
+      "title": "Heridas avanzadas en Hermosillo | Consultorio RISE",
+      "meta": "Curación de heridas avanzadas y heridas que no cierran, en el consultorio médico RISE, Col. Constitución, Hermosillo. El médico valora tu herida.",
       "h1": "Curación de heridas avanzadas en Hermosillo",
       "h2": [
         "Cuándo consultar",
@@ -224,7 +224,7 @@
       "slug": "/servicios/podologia",
       "url": "https://serviciosmedicosrise.com/servicios/podologia",
       "title": "Podología en Hermosillo | Consultorio médico RISE",
-      "meta": "Podología en el consultorio médico RISE, Col. Constitución, Hermosillo: revisión de pies y uñas, según tu caso. WhatsApp 662 353 3813.",
+      "meta": "Podología en el consultorio médico RISE, Col. Constitución, Hermosillo: revisión y cuidado de pies y uñas, según tu caso y valoración del médico.",
       "h1": "Podología en Hermosillo",
       "h2": [
         "Cuidado de pies y uñas",
@@ -266,7 +266,7 @@
       "slug": "/servicios/analisis-clinicos",
       "url": "https://serviciosmedicosrise.com/servicios/analisis-clinicos",
       "title": "Análisis clínicos en Hermosillo | Consultorio RISE",
-      "meta": "Análisis clínicos en el consultorio médico RISE, Col. Constitución, Hermosillo. El médico te orienta sobre el estudio. WhatsApp 662 353 3813.",
+      "meta": "Análisis clínicos en el consultorio médico RISE, Col. Constitución, Hermosillo. El médico te orienta sobre el estudio que necesitas, según tu caso.",
       "h1": "Análisis clínicos en Hermosillo",
       "h2": [
         "¿A quién le puede servir?",
@@ -312,7 +312,7 @@
       "slug": "/servicios/consulta-a-domicilio",
       "url": "https://serviciosmedicosrise.com/servicios/consulta-a-domicilio",
       "title": "Médico a domicilio en Hermosillo | Consultorio RISE",
-      "meta": "Médico a domicilio en Hermosillo, desde el consultorio RISE en Col. Constitución. Se agenda por WhatsApp, de lunes a viernes de 9:00 a 13:00.",
+      "meta": "Médico a domicilio en Hermosillo, desde el consultorio RISE en Col. Constitución. Agenda tu visita de lunes a viernes de 9:00 a 13:00.",
       "h1": "Médico a domicilio en Hermosillo",
       "h2": [
         "Qué puedes consultar",
@@ -358,7 +358,7 @@
       "slug": "/servicios/consulta-medicina-general",
       "url": "https://serviciosmedicosrise.com/servicios/consulta-medicina-general",
       "title": "Médico general en Hermosillo | Consultorio RISE",
-      "meta": "Consulta de medicina general en el consultorio RISE, Col. Constitución, Hermosillo. Lun–Vie 9:00 a 13:00. WhatsApp 662 353 3813.",
+      "meta": "Consulta de medicina general en el consultorio RISE, Col. Constitución, Hermosillo. Atención de lunes a viernes de 9:00 a 13:00, con valoración del médico.",
       "h1": "Médico general en Hermosillo",
       "h2": [
         "Qué puedes platicar en tu consulta",
@@ -405,7 +405,7 @@
       "slug": "/servicios/curaciones",
       "url": "https://serviciosmedicosrise.com/servicios/curaciones",
       "title": "Curaciones de heridas en Hermosillo | Consultorio RISE",
-      "meta": "Curaciones en el consultorio RISE, Col. Constitución, Hermosillo. Si la herida no cierra, pregunta por heridas avanzadas. WhatsApp 662 353 3813.",
+      "meta": "Curaciones de heridas en el consultorio RISE, Col. Constitución, Hermosillo, con valoración del médico. Si la herida no cierra, conoce heridas avanzadas.",
       "h1": "Curaciones de heridas en Hermosillo",
       "h2": [
         "Qué puedes consultar",
@@ -451,7 +451,7 @@
       "slug": "/servicios/antidoping",
       "url": "https://serviciosmedicosrise.com/servicios/antidoping",
       "title": "Prueba antidoping en Hermosillo | Consultorio RISE",
-      "meta": "Prueba antidoping en el consultorio RISE, Col. Constitución, Hermosillo. Pregunta por WhatsApp al 662 353 3813 cómo es el proceso.",
+      "meta": "Prueba antidoping en el consultorio RISE, Col. Constitución, Hermosillo. Te explicamos cómo es el proceso y qué necesitas para tu trámite.",
       "h1": "Prueba antidoping en Hermosillo",
       "h2": [
         "¿Para quién es?",
@@ -492,7 +492,7 @@
       "slug": "/servicios/yesos-puntos",
       "url": "https://serviciosmedicosrise.com/servicios/yesos-puntos",
       "title": "Yesos y retiro de puntos en Hermosillo | Consultorio RISE",
-      "meta": "Yeso, férula y retiro de puntos en el consultorio RISE, Col. Constitución, Hermosillo, con valoración del médico. WhatsApp 662 353 3813.",
+      "meta": "Yeso, férula y retiro de puntos en el consultorio RISE, Col. Constitución, Hermosillo, con valoración del médico antes de cada procedimiento.",
       "h1": "Yesos, férulas y retiro de puntos en Hermosillo",
       "h2": [
         "Yesos y férulas",
