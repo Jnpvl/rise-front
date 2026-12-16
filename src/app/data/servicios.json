@@ -45,6 +45,12 @@
         "postalCode": "83150",
         "addressCountry": "MX"
       },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 29.1030417,
+        "longitude": -110.9528744
+      },
+      "hasMap": "https://maps.app.goo.gl/Z9d5mY7oseZnUHQo9",
       "openingHoursSpecification": [
         {
           "@type": "OpeningHoursSpecification",
