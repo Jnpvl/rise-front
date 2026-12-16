@@ -125,14 +125,30 @@ export class SeoService {
       title: seoCopy.hub.title,
       description: seoCopy.hub.meta,
       canonicalPath: '/servicios',
-      jsonLd: [{
-        '@context': 'https://schema.org',
-        '@type': 'BreadcrumbList',
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Inicio', item: `${SITE_URL}/` },
-          { '@type': 'ListItem', position: 2, name: 'Servicios', item: `${SITE_URL}/servicios` },
-        ],
-      }],
+      jsonLd: [
+        {
+          '@context': 'https://schema.org',
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Inicio', item: `${SITE_URL}/` },
+            { '@type': 'ListItem', position: 2, name: 'Servicios', item: `${SITE_URL}/servicios` },
+          ],
+        },
+        this.servicesItemListJsonLd(),
+      ],
+    };
+  }
+
+  private servicesItemListJsonLd() {
+    return {
+      '@context': 'https://schema.org',
+      '@type': 'ItemList',
+      itemListElement: seoCopy.pages.map((page, index) => ({
+        '@type': 'ListItem',
+        position: index + 1,
+        name: page.name,
+        url: `${SITE_URL}${page.slug}`,
+      })),
     };
   }
 
@@ -149,7 +165,7 @@ export class SeoService {
       title: page.title,
       description: page.meta,
       canonicalPath: page.slug,
-      jsonLd: [this.faqJsonLd(page), this.breadcrumbJsonLd(page)],
+      jsonLd: [this.faqJsonLd(page), this.breadcrumbJsonLd(page), this.serviceJsonLd(page)],
     };
   }
 
@@ -165,6 +181,18 @@ export class SeoService {
           text: faq.a,
         },
       })),
+    };
+  }
+
+  private serviceJsonLd(page: ServicePage) {
+    return {
+      '@context': 'https://schema.org',
+      '@type': 'Service',
+      name: page.name,
+      description: `${page.name} en el consultorio Servicios Médicos RISE, Hermosillo`,
+      url: `${SITE_URL}${page.slug}`,
+      areaServed: { '@type': 'City', name: 'Hermosillo' },
+      provider: { '@id': `${SITE_URL}/#clinica` },
     };
   }
 
