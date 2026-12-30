@@ -232,7 +232,7 @@ export class CalendarComponent implements OnInit {
     const { value: formValues } = await Swal.fire({
       title: 'Nueva Cita',
       html: `
-        <div class="swal2-form-container">
+        <div class="swal2-form-container" data-clarity-mask="true">
           <div class="form-group">
             <label for="swal-patient" class="form-label">Paciente:</label>
             <select id="swal-patient" class="swal2-input">
@@ -458,7 +458,7 @@ export class CalendarComponent implements OnInit {
       const { value: formValues } = await Swal.fire({
         title: 'Editar Cita',
         html: `
-          <div class="swal2-form-container">
+          <div class="swal2-form-container" data-clarity-mask="true">
             <div class="form-group" style="background:#f8fafc;padding:10px 12px;border-radius:8px;margin-bottom:12px;text-align:left;">
               <div style="font-size:12px;color:#64748b;margin-bottom:4px;">Detalle de la cita</div>
               <div style="font-size:13px;"><strong>Doctor:</strong> ${this.escapeHtml(appointmentData.doctorName || '—')}</div>

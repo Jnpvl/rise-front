@@ -189,7 +189,7 @@ export class StaffComponent implements OnInit {
       title: 'Nuevo miembro del staff',
       width: 560,
       html: `
-        <div class="swal2-form-container" style="text-align:left">
+        <div class="swal2-form-container" data-clarity-mask="true" style="text-align:left">
           <div class="form-group" style="margin-bottom:12px">
             <label class="form-label">Nombre completo</label>
             <input id="staff-name" class="swal2-input" placeholder="Ej. Dra. Ana López">
@@ -286,7 +286,7 @@ export class StaffComponent implements OnInit {
       title: 'Editar staff',
       width: 560,
       html: `
-        <div class="swal2-form-container" style="text-align:left">
+        <div class="swal2-form-container" data-clarity-mask="true" style="text-align:left">
           <div class="form-group" style="margin-bottom:12px">
             <label class="form-label">Nombre completo</label>
             <input id="staff-name" class="swal2-input" value="${member.name.replace(/"/g, '&quot;')}">

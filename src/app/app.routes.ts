@@ -1,5 +1,6 @@
 import { Routes } from '@angular/router';
 import { AuthGuard } from './guards/auth.guard';
+import { clarityFreeGuard } from './guards/clarity-free.guard';
 import { NoAuthGuard } from './guards/no-auth.guard';
 
 const loadLanding = () =>
@@ -55,6 +56,7 @@ export const routes: Routes = [
   },
   {
     path: 'admin',
+    canActivate: [clarityFreeGuard],
     children: [
       {
         path: 'auth',
