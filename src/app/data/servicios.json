@@ -135,8 +135,19 @@
       "name": "Pie diabético",
       "slug": "/servicios/pie-diabetico",
       "url": "https://serviciosmedicosrise.com/servicios/pie-diabetico",
-      "title": "Pie diabético en Hermosillo | Consultorio médico RISE",
-      "meta": "Revisión de pie diabético en el consultorio médico RISE, Col. Constitución, Hermosillo. Si una herida del pie no cierra, la valoramos con el médico.",
+      "title": "Pie diabético en Hermosillo: revisión y cuidado | RISE",
+      "meta": "Pie diabético en Hermosillo: si vives con diabetes, revisamos la piel, las uñas y la sensibilidad de tus pies en Col. Constitución. Agenda tu revisión.",
+      "lastmod": "2026-12-29",
+      "service_schema": {
+        "description": "Pie diabético en Hermosillo: si vives con diabetes, revisamos la piel, las uñas y la sensibilidad de tus pies en Col. Constitución. Agenda tu revisión.",
+        "serviceType": "Revisión de pie diabético",
+        "alternateName": [
+          "Pie diabético en Hermosillo",
+          "Revisión de pie diabético",
+          "Podología para personas con diabetes",
+          "Cuidado de pies para diabéticos"
+        ]
+      },
       "h1": "Pie diabético en Hermosillo",
       "h2": [
         "Qué revisamos",
@@ -182,8 +193,19 @@
       "name": "Heridas avanzadas",
       "slug": "/servicios/heridas-avanzadas",
       "url": "https://serviciosmedicosrise.com/servicios/heridas-avanzadas",
-      "title": "Heridas avanzadas en Hermosillo | Consultorio RISE",
-      "meta": "Curación de heridas avanzadas y heridas que no cierran, en el consultorio médico RISE, Col. Constitución, Hermosillo. El médico valora tu herida.",
+      "title": "Heridas avanzadas o que no cierran en Hermosillo | RISE",
+      "meta": "Curación de heridas avanzadas en Hermosillo: si tu herida no cierra, tarda en sanar o necesita seguimiento, en Col. Constitución valoramos tu caso.",
+      "lastmod": "2026-12-29",
+      "service_schema": {
+        "description": "Curación de heridas avanzadas en Hermosillo: si tu herida no cierra, tarda en sanar o necesita seguimiento, en Col. Constitución valoramos tu caso.",
+        "serviceType": "Curación de heridas avanzadas",
+        "alternateName": [
+          "Heridas avanzadas en Hermosillo",
+          "Curación de heridas avanzadas",
+          "Heridas que no cierran en Hermosillo",
+          "Heridas que tardan en sanar"
+        ]
+      },
       "h1": "Curación de heridas avanzadas en Hermosillo",
       "h2": [
         "Cuándo consultar",
@@ -229,8 +251,20 @@
       "name": "Podología",
       "slug": "/servicios/podologia",
       "url": "https://serviciosmedicosrise.com/servicios/podologia",
-      "title": "Podología en Hermosillo | Consultorio médico RISE",
-      "meta": "Podología en el consultorio médico RISE, Col. Constitución, Hermosillo: revisión y cuidado de pies y uñas, según tu caso y valoración del médico.",
+      "title": "Podólogo en Hermosillo: pies, uñas y uñeros | RISE",
+      "meta": "Podólogo en Hermosillo: revisamos pies y uñas en Col. Constitución. Si tienes uñeros u otras molestias, consulta tu caso y agenda tu revisión.",
+      "lastmod": "2026-12-29",
+      "service_schema": {
+        "description": "Podólogo en Hermosillo: revisamos pies y uñas en Col. Constitución. Si tienes uñeros u otras molestias, consulta tu caso y agenda tu revisión.",
+        "serviceType": "Podología",
+        "alternateName": [
+          "Podólogo en Hermosillo",
+          "Podología en Hermosillo",
+          "Servicio podológico en Hermosillo",
+          "Cuidado de pies y uñas",
+          "Doctor de los pies"
+        ]
+      },
       "h1": "Podología en Hermosillo",
       "h2": [
         "Cuidado de pies y uñas",
@@ -271,8 +305,19 @@
       "name": "Análisis clínicos",
       "slug": "/servicios/analisis-clinicos",
       "url": "https://serviciosmedicosrise.com/servicios/analisis-clinicos",
-      "title": "Análisis clínicos en Hermosillo | Consultorio RISE",
-      "meta": "Análisis clínicos en el consultorio médico RISE, Col. Constitución, Hermosillo. El médico te orienta sobre el estudio que necesitas, según tu caso.",
+      "title": "Análisis clínicos en Hermosillo: estudios médicos | RISE",
+      "meta": "Análisis clínicos en Hermosillo, Col. Constitución. Pregunta por tus estudios médicos, tengas o no una orden: el médico te orienta según tu caso.",
+      "lastmod": "2026-12-29",
+      "service_schema": {
+        "description": "Análisis clínicos en Hermosillo, Col. Constitución. Pregunta por tus estudios médicos, tengas o no una orden: el médico te orienta según tu caso.",
+        "serviceType": "Análisis clínicos",
+        "alternateName": [
+          "Análisis clínicos en Hermosillo",
+          "Análisis clínicos Hermosillo centro",
+          "Estudios médicos en Hermosillo",
+          "Análisis médicos en Hermosillo"
+        ]
+      },
       "h1": "Análisis clínicos en Hermosillo",
       "h2": [
         "¿A quién le puede servir?",
@@ -319,6 +364,17 @@
       "url": "https://serviciosmedicosrise.com/servicios/consulta-a-domicilio",
       "title": "Médico a domicilio en Hermosillo | Consultorio RISE",
       "meta": "Médico a domicilio en Hermosillo, desde el consultorio RISE en Col. Constitución. Agenda tu visita de lunes a viernes de 9:00 a 13:00.",
+      "lastmod": "2026-12-29",
+      "service_schema": {
+        "description": "Consulta médica a domicilio en Hermosillo para valoración de medicina general o seguimiento, con cita previa.",
+        "serviceType": "Consulta médica a domicilio",
+        "alternateName": [
+          "Médico a domicilio en Hermosillo",
+          "Doctor a domicilio en Hermosillo",
+          "Consulta a domicilio en Hermosillo",
+          "Médico general a domicilio"
+        ]
+      },
       "h1": "Médico a domicilio en Hermosillo",
       "h2": [
         "Qué puedes consultar",

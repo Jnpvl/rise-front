@@ -185,12 +185,14 @@ export class SeoService {
   }
 
   private serviceJsonLd(page: ServicePage) {
+    const schema = page.service_schema;
     return {
       '@context': 'https://schema.org',
       '@type': 'Service',
       name: page.name,
-      description: `${page.name} en el consultorio Servicios Médicos RISE, Hermosillo`,
+      description: schema?.description ?? `${page.name} en el consultorio Servicios Médicos RISE, Hermosillo`,
       url: `${SITE_URL}${page.slug}`,
+      ...(schema && { serviceType: schema.serviceType, alternateName: schema.alternateName }),
       areaServed: { '@type': 'City', name: 'Hermosillo' },
       provider: { '@id': `${SITE_URL}/#clinica` },
     };
