@@ -83,7 +83,7 @@
             <div class="agenda-detail"><strong>Ante una urgencia</strong><p>Ante una urgencia grave, acude a urgencias o llama al 911.</p></div>
           </div>
         </div>
-        <form class="rise-form" (submit)="onAppointmentSubmit($event)" aria-label="Formulario de cita">
+        <form class="rise-form" data-clarity-mask="true" (submit)="onAppointmentSubmit($event)" aria-label="Formulario de cita">
           <h3>{{ homeCopy.formulario_cita.titulo }}</h3>
           <div class="form-two">
             <label class="form-label"><span>{{ homeCopy.formulario_cita.campos.nombre }}</span><input class="input-brand" name="apptName" [(ngModel)]="appointmentForm.name" required placeholder="Tu nombre" /></label>
